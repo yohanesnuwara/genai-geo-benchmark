@@ -1,0 +1,128 @@
+[
+  {
+    "sample_id": "S001",
+    "primary_class": "01_normal",
+    "seed": 20261208,
+    "reference_path": "original_schematic_pilot/reference_by_class/01_normal/S001",
+    "validation": "construction label only; no independent expert review"
+  },
+  {
+    "sample_id": "S002",
+    "primary_class": "01_normal",
+    "seed": 20261209,
+    "reference_path": "original_schematic_pilot/reference_by_class/01_normal/S002",
+    "validation": "construction label only; no independent expert review"
+  },
+  {
+    "sample_id": "S003",
+    "primary_class": "02_reverse",
+    "seed": 20261308,
+    "reference_path": "original_schematic_pilot/reference_by_class/02_reverse/S003",
+    "validation": "construction label only; no independent expert review"
+  },
+  {
+    "sample_id": "S004",
+    "primary_class": "02_reverse",
+    "seed": 20261309,
+    "reference_path": "original_schematic_pilot/reference_by_class/02_reverse/S004",
+    "validation": "construction label only; no independent expert review"
+  },
+  {
+    "sample_id": "S005",
+    "primary_class": "03_thrust",
+    "seed": 20261408,
+    "reference_path": "original_schematic_pilot/reference_by_class/03_thrust/S005",
+    "validation": "construction label only; no independent expert review"
+  },
+  {
+    "sample_id": "S006",
+    "primary_class": "03_thrust",
+    "seed": 20261409,
+    "reference_path": "original_schematic_pilot/reference_by_class/03_thrust/S006",
+    "validation": "construction label only; no independent expert review"
+  },
+  {
+    "sample_id": "S007",
+    "primary_class": "04_listric",
+    "seed": 20261508,
+    "reference_path": "original_schematic_pilot/reference_by_class/04_listric/S007",
+    "validation": "construction label only; no independent expert review"
+  },
+  {
+    "sample_id": "S008",
+    "primary_class": "04_listric",
+    "seed": 20261509,
+    "reference_path": "original_schematic_pilot/reference_by_class/04_listric/S008",
+    "validation": "construction label only; no independent expert review"
+  },
+  {
+    "sample_id": "S009",
+    "primary_class": "05_positive_flower",
+    "seed": 20261608,
+    "reference_path": "original_schematic_pilot/reference_by_class/05_positive_flower/S009",
+    "validation": "construction label only; no independent expert review"
+  },
+  {
+    "sample_id": "S010",
+    "primary_class": "05_positive_flower",
+    "seed": 20261609,
+    "reference_path": "original_schematic_pilot/reference_by_class/05_positive_flower/S010",
+    "validation": "construction label only; no independent expert review"
+  },
+  {
+    "sample_id": "S011",
+    "primary_class": "06_negative_flower",
+    "seed": 20261708,
+    "reference_path": "original_schematic_pilot/reference_by_class/06_negative_flower/S011",
+    "validation": "construction label only; no independent expert review"
+  },
+  {
+    "sample_id": "S012",
+    "primary_class": "06_negative_flower",
+    "seed": 20261709,
+    "reference_path": "original_schematic_pilot/reference_by_class/06_negative_flower/S012",
+    "validation": "construction label only; no independent expert review"
+  },
+  {
+    "sample_id": "S013",
+    "primary_class": "07_horst_graben",
+    "seed": 20261808,
+    "reference_path": "original_schematic_pilot/reference_by_class/07_horst_graben/S013",
+    "validation": "construction label only; no independent expert review"
+  },
+  {
+    "sample_id": "S014",
+    "primary_class": "07_horst_graben",
+    "seed": 20261809,
+    "reference_path": "original_schematic_pilot/reference_by_class/07_horst_graben/S014",
+    "validation": "construction label only; no independent expert review"
+  },
+  {
+    "sample_id": "S015",
+    "primary_class": "08_tectonic_inversion",
+    "seed": 20261908,
+    "reference_path": "original_schematic_pilot/reference_by_class/08_tectonic_inversion/S015",
+    "validation": "construction label only; no independent expert review"
+  },
+  {
+    "sample_id": "S016",
+    "primary_class": "08_tectonic_inversion",
+    "seed": 20261909,
+    "reference_path": "original_schematic_pilot/reference_by_class/08_tectonic_inversion/S016",
+    "validation": "construction label only; no independent expert review"
+  },
+  {
+    "sample_id": "S017",
+    "primary_class": "09_polygonal",
+    "seed": 20262008,
+    "reference_path": "original_schematic_pilot/reference_by_class/09_polygonal/S017",
+    "validation": "construction label only; no independent expert review"
+  },
+  {
+    "sample_id": "S018",
+    "primary_class": "09_polygonal",
+    "seed": 20262009,
+    "reference_path": "original_schematic_pilot/reference_by_class/09_polygonal/S018",
+    "validation": "construction label only; no independent expert review"
+  }
+]

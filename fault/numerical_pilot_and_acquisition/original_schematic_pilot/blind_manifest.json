@@ -1,0 +1,290 @@
+[
+  {
+    "sample_id": "S001",
+    "origin": "original_schematic_pilot_not_external",
+    "3d_axis_order": "z,y,x",
+    "vertical_2d_axis_order": "z,x",
+    "horizontal_2d_axis_order": "y,x",
+    "vertical_slice_y_index": 24,
+    "horizontal_slice_z_index": 56,
+    "grid_spacing_m": [
+      10,
+      10,
+      10
+    ],
+    "depth_positive_down": true,
+    "input_path": "original_schematic_pilot/blind_inputs/S001"
+  },
+  {
+    "sample_id": "S002",
+    "origin": "original_schematic_pilot_not_external",
+    "3d_axis_order": "z,y,x",
+    "vertical_2d_axis_order": "z,x",
+    "horizontal_2d_axis_order": "y,x",
+    "vertical_slice_y_index": 24,
+    "horizontal_slice_z_index": 56,
+    "grid_spacing_m": [
+      10,
+      10,
+      10
+    ],
+    "depth_positive_down": true,
+    "input_path": "original_schematic_pilot/blind_inputs/S002"
+  },
+  {
+    "sample_id": "S003",
+    "origin": "original_schematic_pilot_not_external",
+    "3d_axis_order": "z,y,x",
+    "vertical_2d_axis_order": "z,x",
+    "horizontal_2d_axis_order": "y,x",
+    "vertical_slice_y_index": 24,
+    "horizontal_slice_z_index": 56,
+    "grid_spacing_m": [
+      10,
+      10,
+      10
+    ],
+    "depth_positive_down": true,
+    "input_path": "original_schematic_pilot/blind_inputs/S003"
+  },
+  {
+    "sample_id": "S004",
+    "origin": "original_schematic_pilot_not_external",
+    "3d_axis_order": "z,y,x",
+    "vertical_2d_axis_order": "z,x",
+    "horizontal_2d_axis_order": "y,x",
+    "vertical_slice_y_index": 24,
+    "horizontal_slice_z_index": 56,
+    "grid_spacing_m": [
+      10,
+      10,
+      10
+    ],
+    "depth_positive_down": true,
+    "input_path": "original_schematic_pilot/blind_inputs/S004"
+  },
+  {
+    "sample_id": "S005",
+    "origin": "original_schematic_pilot_not_external",
+    "3d_axis_order": "z,y,x",
+    "vertical_2d_axis_order": "z,x",
+    "horizontal_2d_axis_order": "y,x",
+    "vertical_slice_y_index": 24,
+    "horizontal_slice_z_index": 56,
+    "grid_spacing_m": [
+      10,
+      10,
+      10
+    ],
+    "depth_positive_down": true,
+    "input_path": "original_schematic_pilot/blind_inputs/S005"
+  },
+  {
+    "sample_id": "S006",
+    "origin": "original_schematic_pilot_not_external",
+    "3d_axis_order": "z,y,x",
+    "vertical_2d_axis_order": "z,x",
+    "horizontal_2d_axis_order": "y,x",
+    "vertical_slice_y_index": 24,
+    "horizontal_slice_z_index": 56,
+    "grid_spacing_m": [
+      10,
+      10,
+      10
+    ],
+    "depth_positive_down": true,
+    "input_path": "original_schematic_pilot/blind_inputs/S006"
+  },
+  {
+    "sample_id": "S007",
+    "origin": "original_schematic_pilot_not_external",
+    "3d_axis_order": "z,y,x",
+    "vertical_2d_axis_order": "z,x",
+    "horizontal_2d_axis_order": "y,x",
+    "vertical_slice_y_index": 24,
+    "horizontal_slice_z_index": 56,
+    "grid_spacing_m": [
+      10,
+      10,
+      10
+    ],
+    "depth_positive_down": true,
+    "input_path": "original_schematic_pilot/blind_inputs/S007"
+  },
+  {
+    "sample_id": "S008",
+    "origin": "original_schematic_pilot_not_external",
+    "3d_axis_order": "z,y,x",
+    "vertical_2d_axis_order": "z,x",
+    "horizontal_2d_axis_order": "y,x",
+    "vertical_slice_y_index": 24,
+    "horizontal_slice_z_index": 56,
+    "grid_spacing_m": [
+      10,
+      10,
+      10
+    ],
+    "depth_positive_down": true,
+    "input_path": "original_schematic_pilot/blind_inputs/S008"
+  },
+  {
+    "sample_id": "S009",
+    "origin": "original_schematic_pilot_not_external",
+    "3d_axis_order": "z,y,x",
+    "vertical_2d_axis_order": "z,x",
+    "horizontal_2d_axis_order": "y,x",
+    "vertical_slice_y_index": 24,
+    "horizontal_slice_z_index": 56,
+    "grid_spacing_m": [
+      10,
+      10,
+      10
+    ],
+    "depth_positive_down": true,
+    "input_path": "original_schematic_pilot/blind_inputs/S009"
+  },
+  {
+    "sample_id": "S010",
+    "origin": "original_schematic_pilot_not_external",
+    "3d_axis_order": "z,y,x",
+    "vertical_2d_axis_order": "z,x",
+    "horizontal_2d_axis_order": "y,x",
+    "vertical_slice_y_index": 24,
+    "horizontal_slice_z_index": 56,
+    "grid_spacing_m": [
+      10,
+      10,
+      10
+    ],
+    "depth_positive_down": true,
+    "input_path": "original_schematic_pilot/blind_inputs/S010"
+  },
+  {
+    "sample_id": "S011",
+    "origin": "original_schematic_pilot_not_external",
+    "3d_axis_order": "z,y,x",
+    "vertical_2d_axis_order": "z,x",
+    "horizontal_2d_axis_order": "y,x",
+    "vertical_slice_y_index": 24,
+    "horizontal_slice_z_index": 56,
+    "grid_spacing_m": [
+      10,
+      10,
+      10
+    ],
+    "depth_positive_down": true,
+    "input_path": "original_schematic_pilot/blind_inputs/S011"
+  },
+  {
+    "sample_id": "S012",
+    "origin": "original_schematic_pilot_not_external",
+    "3d_axis_order": "z,y,x",
+    "vertical_2d_axis_order": "z,x",
+    "horizontal_2d_axis_order": "y,x",
+    "vertical_slice_y_index": 24,
+    "horizontal_slice_z_index": 56,
+    "grid_spacing_m": [
+      10,
+      10,
+      10
+    ],
+    "depth_positive_down": true,
+    "input_path": "original_schematic_pilot/blind_inputs/S012"
+  },
+  {
+    "sample_id": "S013",
+    "origin": "original_schematic_pilot_not_external",
+    "3d_axis_order": "z,y,x",
+    "vertical_2d_axis_order": "z,x",
+    "horizontal_2d_axis_order": "y,x",
+    "vertical_slice_y_index": 24,
+    "horizontal_slice_z_index": 56,
+    "grid_spacing_m": [
+      10,
+      10,
+      10
+    ],
+    "depth_positive_down": true,
+    "input_path": "original_schematic_pilot/blind_inputs/S013"
+  },
+  {
+    "sample_id": "S014",
+    "origin": "original_schematic_pilot_not_external",
+    "3d_axis_order": "z,y,x",
+    "vertical_2d_axis_order": "z,x",
+    "horizontal_2d_axis_order": "y,x",
+    "vertical_slice_y_index": 24,
+    "horizontal_slice_z_index": 56,
+    "grid_spacing_m": [
+      10,
+      10,
+      10
+    ],
+    "depth_positive_down": true,
+    "input_path": "original_schematic_pilot/blind_inputs/S014"
+  },
+  {
+    "sample_id": "S015",
+    "origin": "original_schematic_pilot_not_external",
+    "3d_axis_order": "z,y,x",
+    "vertical_2d_axis_order": "z,x",
+    "horizontal_2d_axis_order": "y,x",
+    "vertical_slice_y_index": 24,
+    "horizontal_slice_z_index": 56,
+    "grid_spacing_m": [
+      10,
+      10,
+      10
+    ],
+    "depth_positive_down": true,
+    "input_path": "original_schematic_pilot/blind_inputs/S015"
+  },
+  {
+    "sample_id": "S016",
+    "origin": "original_schematic_pilot_not_external",
+    "3d_axis_order": "z,y,x",
+    "vertical_2d_axis_order": "z,x",
+    "horizontal_2d_axis_order": "y,x",
+    "vertical_slice_y_index": 24,
+    "horizontal_slice_z_index": 56,
+    "grid_spacing_m": [
+      10,
+      10,
+      10
+    ],
+    "depth_positive_down": true,
+    "input_path": "original_schematic_pilot/blind_inputs/S016"
+  },
+  {
+    "sample_id": "S017",
+    "origin": "original_schematic_pilot_not_external",
+    "3d_axis_order": "z,y,x",
+    "vertical_2d_axis_order": "z,x",
+    "horizontal_2d_axis_order": "y,x",
+    "vertical_slice_y_index": 24,
+    "horizontal_slice_z_index": 56,
+    "grid_spacing_m": [
+      10,
+      10,
+      10
+    ],
+    "depth_positive_down": true,
+    "input_path": "original_schematic_pilot/blind_inputs/S017"
+  },
+  {
+    "sample_id": "S018",
+    "origin": "original_schematic_pilot_not_external",
+    "3d_axis_order": "z,y,x",
+    "vertical_2d_axis_order": "z,x",
+    "horizontal_2d_axis_order": "y,x",
+    "vertical_slice_y_index": 24,
+    "horizontal_slice_z_index": 56,
+    "grid_spacing_m": [
+      10,
+      10,
+      10
+    ],
+    "depth_positive_down": true,
+    "input_path": "original_schematic_pilot/blind_inputs/S018"
+  }
+]

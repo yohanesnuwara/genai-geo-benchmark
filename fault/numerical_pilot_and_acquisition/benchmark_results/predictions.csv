@@ -1,0 +1,325 @@
+model,track,blind_id,sample_id,true_class,predicted_class,correct,confidence,rationale
+gpt-6.2-astra,picture,P17,S001,01_normal,01_normal,1,0.99,transcribed from agent reply (file write blocked)
+gpt-6.2-astra,picture,P08,S002,01_normal,01_normal,1,0.99,transcribed from agent reply (file write blocked)
+gpt-6.2-astra,picture,P14,S003,02_reverse,02_reverse,1,0.99,transcribed from agent reply (file write blocked)
+gpt-6.2-astra,picture,P02,S004,02_reverse,02_reverse,1,0.97,transcribed from agent reply (file write blocked)
+gpt-6.2-astra,picture,P07,S005,03_thrust,03_thrust,1,0.98,transcribed from agent reply (file write blocked)
+gpt-6.2-astra,picture,P03,S006,03_thrust,03_thrust,1,0.97,transcribed from agent reply (file write blocked)
+gpt-6.2-astra,picture,P18,S007,04_listric,04_listric,1,0.99,transcribed from agent reply (file write blocked)
+gpt-6.2-astra,picture,P15,S008,04_listric,04_listric,1,0.99,transcribed from agent reply (file write blocked)
+gpt-6.2-astra,picture,P09,S009,05_positive_flower,05_positive_flower,1,0.96,transcribed from agent reply (file write blocked)
+gpt-6.2-astra,picture,P10,S010,05_positive_flower,05_positive_flower,1,0.99,transcribed from agent reply (file write blocked)
+gpt-6.2-astra,picture,P05,S011,06_negative_flower,06_negative_flower,1,0.98,transcribed from agent reply (file write blocked)
+gpt-6.2-astra,picture,P12,S012,06_negative_flower,06_negative_flower,1,0.98,transcribed from agent reply (file write blocked)
+gpt-6.2-astra,picture,P04,S013,07_horst_graben,07_horst_graben,1,0.99,transcribed from agent reply (file write blocked)
+gpt-6.2-astra,picture,P11,S014,07_horst_graben,07_horst_graben,1,0.99,transcribed from agent reply (file write blocked)
+gpt-6.2-astra,picture,P16,S015,08_tectonic_inversion,08_tectonic_inversion,1,0.99,transcribed from agent reply (file write blocked)
+gpt-6.2-astra,picture,P01,S016,08_tectonic_inversion,08_tectonic_inversion,1,0.98,transcribed from agent reply (file write blocked)
+gpt-6.2-astra,picture,P06,S017,09_polygonal,09_polygonal,1,0.99,transcribed from agent reply (file write blocked)
+gpt-6.2-astra,picture,P13,S018,09_polygonal,09_polygonal,1,0.99,transcribed from agent reply (file write blocked)
+gpt-6.2-sol,picture,P17,S001,01_normal,01_normal,1,0.99,transcribed from agent reply (file write blocked)
+gpt-6.2-sol,picture,P08,S002,01_normal,01_normal,1,0.99,transcribed from agent reply (file write blocked)
+gpt-6.2-sol,picture,P14,S003,02_reverse,02_reverse,1,0.98,transcribed from agent reply (file write blocked)
+gpt-6.2-sol,picture,P02,S004,02_reverse,02_reverse,1,0.9,transcribed from agent reply (file write blocked)
+gpt-6.2-sol,picture,P07,S005,03_thrust,03_thrust,1,0.98,transcribed from agent reply (file write blocked)
+gpt-6.2-sol,picture,P03,S006,03_thrust,03_thrust,1,0.96,transcribed from agent reply (file write blocked)
+gpt-6.2-sol,picture,P18,S007,04_listric,04_listric,1,0.99,transcribed from agent reply (file write blocked)
+gpt-6.2-sol,picture,P15,S008,04_listric,04_listric,1,0.98,transcribed from agent reply (file write blocked)
+gpt-6.2-sol,picture,P09,S009,05_positive_flower,05_positive_flower,1,0.97,transcribed from agent reply (file write blocked)
+gpt-6.2-sol,picture,P10,S010,05_positive_flower,05_positive_flower,1,0.99,transcribed from agent reply (file write blocked)
+gpt-6.2-sol,picture,P05,S011,06_negative_flower,06_negative_flower,1,0.99,transcribed from agent reply (file write blocked)
+gpt-6.2-sol,picture,P12,S012,06_negative_flower,06_negative_flower,1,0.98,transcribed from agent reply (file write blocked)
+gpt-6.2-sol,picture,P04,S013,07_horst_graben,07_horst_graben,1,0.99,transcribed from agent reply (file write blocked)
+gpt-6.2-sol,picture,P11,S014,07_horst_graben,07_horst_graben,1,0.99,transcribed from agent reply (file write blocked)
+gpt-6.2-sol,picture,P16,S015,08_tectonic_inversion,08_tectonic_inversion,1,0.99,transcribed from agent reply (file write blocked)
+gpt-6.2-sol,picture,P01,S016,08_tectonic_inversion,08_tectonic_inversion,1,0.99,transcribed from agent reply (file write blocked)
+gpt-6.2-sol,picture,P06,S017,09_polygonal,09_polygonal,1,0.95,transcribed from agent reply (file write blocked)
+gpt-6.2-sol,picture,P13,S018,09_polygonal,09_polygonal,1,0.98,transcribed from agent reply (file write blocked)
+claude-opus-5.5,picture,P17,S001,01_normal,01_normal,1,0.8,transcribed from agent reply (file write blocked)
+claude-opus-5.5,picture,P08,S002,01_normal,01_normal,1,0.8,transcribed from agent reply (file write blocked)
+claude-opus-5.5,picture,P14,S003,02_reverse,02_reverse,1,0.75,transcribed from agent reply (file write blocked)
+claude-opus-5.5,picture,P02,S004,02_reverse,02_reverse,1,0.55,transcribed from agent reply (file write blocked)
+claude-opus-5.5,picture,P07,S005,03_thrust,03_thrust,1,0.75,transcribed from agent reply (file write blocked)
+claude-opus-5.5,picture,P03,S006,03_thrust,03_thrust,1,0.6,transcribed from agent reply (file write blocked)
+claude-opus-5.5,picture,P18,S007,04_listric,04_listric,1,0.75,transcribed from agent reply (file write blocked)
+claude-opus-5.5,picture,P15,S008,04_listric,04_listric,1,0.75,transcribed from agent reply (file write blocked)
+claude-opus-5.5,picture,P09,S009,05_positive_flower,06_negative_flower,0,0.5,transcribed from agent reply (file write blocked)
+claude-opus-5.5,picture,P10,S010,05_positive_flower,05_positive_flower,1,0.65,transcribed from agent reply (file write blocked)
+claude-opus-5.5,picture,P05,S011,06_negative_flower,06_negative_flower,1,0.8,transcribed from agent reply (file write blocked)
+claude-opus-5.5,picture,P12,S012,06_negative_flower,06_negative_flower,1,0.8,transcribed from agent reply (file write blocked)
+claude-opus-5.5,picture,P04,S013,07_horst_graben,07_horst_graben,1,0.8,transcribed from agent reply (file write blocked)
+claude-opus-5.5,picture,P11,S014,07_horst_graben,07_horst_graben,1,0.8,transcribed from agent reply (file write blocked)
+claude-opus-5.5,picture,P16,S015,08_tectonic_inversion,08_tectonic_inversion,1,0.7,transcribed from agent reply (file write blocked)
+claude-opus-5.5,picture,P01,S016,08_tectonic_inversion,08_tectonic_inversion,1,0.7,transcribed from agent reply (file write blocked)
+claude-opus-5.5,picture,P06,S017,09_polygonal,09_polygonal,1,0.6,transcribed from agent reply (file write blocked)
+claude-opus-5.5,picture,P13,S018,09_polygonal,09_polygonal,1,0.8,transcribed from agent reply (file write blocked)
+claude-sonnet-5.5,picture,P17,S001,01_normal,01_normal,1,0.5,"Steep fault dipping right, right side down, mostly planar"
+claude-sonnet-5.5,picture,P08,S002,01_normal,01_normal,1,0.6,"Steep planar fault dipping right, hanging wall down consistently"
+claude-sonnet-5.5,picture,P14,S003,02_reverse,01_normal,0,0.65,"Steep planar fault, right side down"
+claude-sonnet-5.5,picture,P02,S004,02_reverse,02_reverse,1,0.6,"Single fault dipping right, hanging wall (right) up, moderate-steep dip, little curvature"
+claude-sonnet-5.5,picture,P07,S005,03_thrust,03_thrust,1,0.6,"Low-angle (~35 deg) fault, hanging wall up, large displacement"
+claude-sonnet-5.5,picture,P03,S006,03_thrust,01_normal,0,0.4,"Fault dipping right ~50 deg, right side stepped down, planar"
+claude-sonnet-5.5,picture,P18,S007,04_listric,04_listric,1,0.65,"Fault steep shallow and flattens with depth, hanging wall down"
+claude-sonnet-5.5,picture,P15,S008,04_listric,04_listric,1,0.5,"Fault steep at top flattening with depth, hanging wall down"
+claude-sonnet-5.5,picture,P09,S009,05_positive_flower,06_negative_flower,0,0.6,"Down-dropped central wedge narrowing downward, converging faults"
+claude-sonnet-5.5,picture,P10,S010,05_positive_flower,06_negative_flower,0,0.8,"Funnel-shaped central sag, faults converge with depth"
+claude-sonnet-5.5,picture,P05,S011,06_negative_flower,06_negative_flower,1,0.7,"Central down-dropped wedge bounded by faults converging downward, sag in center"
+claude-sonnet-5.5,picture,P12,S012,06_negative_flower,06_negative_flower,1,0.8,"Faults converge downward, central block down-dropped"
+claude-sonnet-5.5,picture,P04,S013,07_horst_graben,07_horst_graben,1,0.8,"Multiple steep opposite-dipping faults, central block shifted relative to flanks, stepped blocks"
+claude-sonnet-5.5,picture,P11,S014,07_horst_graben,07_horst_graben,1,0.7,Wide central graben bounded by steep roughly parallel faults
+claude-sonnet-5.5,picture,P16,S015,08_tectonic_inversion,04_listric,0,0.35,"Curved fault with drag/rollover folding of layers, hanging wall down"
+claude-sonnet-5.5,picture,P01,S016,08_tectonic_inversion,08_tectonic_inversion,1,0.5,"Shallow fault shows right-side up (reverse), deeper fault shows right-side down (normal); throw sign changes with depth"
+claude-sonnet-5.5,picture,P06,S017,09_polygonal,09_polygonal,1,0.6,Section has subtle small offsets/disrupted zones; depth slice shows polygonal patches
+claude-sonnet-5.5,picture,P13,S018,09_polygonal,09_polygonal,1,0.6,"Small stepped blocks in section, depth slice shows polygonal cells"
+claude-haiku-5.5,picture,P17,S001,01_normal,01_normal,1,0.5,Two straight normal faults with consistent dip (about 60 degrees) and hanging walls down to the right; no curvature or flower geometry.
+claude-haiku-5.5,picture,P08,S002,01_normal,01_normal,1,0.5,"Essentially planar fault dipping about 65 degrees to the right with right block down by about 80-100 m; no curvature, splays, or flower geometry."
+claude-haiku-5.5,picture,P14,S003,02_reverse,02_reverse,1,0.4,Steep fault (about 63 degrees) from x~350 z~330 to x~760 z~1100 where the hanging wall (right) is shallower than the footwall at depth; upper segment bends into the same plane.
+claude-haiku-5.5,picture,P02,S004,02_reverse,01_normal,0,0.4,Steep lower fault (x~480 to 760) dips down-right with right block displaced down; small upper fault with similar sense; no flower or horst pattern.
+claude-haiku-5.5,picture,P07,S005,03_thrust,04_listric,0,0.45,"Fault dip shallows with depth (about 45 degrees near surface, about 30 degrees deeper), curving toward a gentle lower segment; right block down; antithetic splay at x~700-900."
+claude-haiku-5.5,picture,P03,S006,03_thrust,01_normal,0,0.4,Staircase fault from x~120 z~350 to x~850 z~850 with consistent down-to-right throw; only mild dip change with depth.
+claude-haiku-5.5,picture,P18,S007,04_listric,01_normal,0,0.35,Single fault dipping about 50 degrees with right block down by roughly 80-100 m near z~550-650; little curvature or branching.
+claude-haiku-5.5,picture,P15,S008,04_listric,08_tectonic_inversion,0,0.35,"Upper fault segment has the hanging wall up (reverse-like), while the lower segment near z~700-850 shows the right block down; sense of throw changes with depth."
+claude-haiku-5.5,picture,P09,S009,05_positive_flower,06_negative_flower,0,0.3,"Central column bounded by faults that converge downward (wide at top, narrow near z~750); hooked reflector splay near base; similar geometry to P05."
+claude-haiku-5.5,picture,P10,S010,05_positive_flower,05_positive_flower,1,0.25,"Central block with reflectors shallower than the flanks near the top, bounded by steep faults; ambiguous between uplift and sag."
+claude-haiku-5.5,picture,P05,S011,06_negative_flower,06_negative_flower,1,0.4,"Central trough bounded by inward-dipping faults that narrow sharply with depth (wide at z~200, narrow at z~800); depth slice shows a narrow fault-bounded strip."
+claude-haiku-5.5,picture,P12,S012,06_negative_flower,06_negative_flower,1,0.3,Central V-shaped block with inward-dipping bounding faults narrowing from about x 280-620 at the top to x 430-500 near z~780; bent reflectors inside.
+claude-haiku-5.5,picture,P04,S013,07_horst_graben,07_horst_graben,1,0.4,Central block between near-vertical bounding faults at x~300 and x~720 sags relative to flanking blocks; repeated block pattern across the section.
+claude-haiku-5.5,picture,P11,S014,07_horst_graben,07_horst_graben,1,0.3,"Central block bounded by two faults at x~260-400 and x~620-800 that narrow with depth; flanking blocks shifted relative to centre, forming a graben/horst-like arrangement."
+claude-haiku-5.5,picture,P16,S015,08_tectonic_inversion,04_listric,0,0.4,"Curved fault with steep upper part flattening at depth; hanging-wall reflectors rollover downward into the fault (drag), typical listric normal geometry; lower planar normal fault nearby."
+claude-haiku-5.5,picture,P01,S016,08_tectonic_inversion,08_tectonic_inversion,1,0.35,Upper fault at x~330 shows hanging wall up (reverse-like) while lower fault at x~470-620 dips steeply with right block down; anticlinal drape above the lower fault suggests sense reversal.
+claude-haiku-5.5,picture,P06,S017,09_polygonal,09_polygonal,1,0.3,"No clear throughgoing fault; disturbed, lensoid reflector gaps at x~200-500, z~400-750 and irregular blob-like depth slice patterns."
+claude-haiku-5.5,picture,P13,S018,09_polygonal,09_polygonal,1,0.5,"Multiple small, non-aligned vertical offsets of reflectors at several x positions; depth slice shows irregular polygonal dark/light patches with no single master fault."
+gpt-6-luna,picture,P17,S001,01_normal,01_normal,1,0.88,transcribed from agent reply (no file tool)
+gpt-6-luna,picture,P08,S002,01_normal,01_normal,1,0.87,transcribed from agent reply (no file tool)
+gpt-6-luna,picture,P14,S003,02_reverse,01_normal,0,0.87,transcribed from agent reply (no file tool)
+gpt-6-luna,picture,P02,S004,02_reverse,01_normal,0,0.86,transcribed from agent reply (no file tool)
+gpt-6-luna,picture,P07,S005,03_thrust,01_normal,0,0.91,transcribed from agent reply (no file tool)
+gpt-6-luna,picture,P03,S006,03_thrust,03_thrust,1,0.52,transcribed from agent reply (no file tool)
+gpt-6-luna,picture,P18,S007,04_listric,02_reverse,0,0.58,transcribed from agent reply (no file tool)
+gpt-6-luna,picture,P15,S008,04_listric,08_tectonic_inversion,0,0.58,transcribed from agent reply (no file tool)
+gpt-6-luna,picture,P09,S009,05_positive_flower,06_negative_flower,0,0.56,transcribed from agent reply (no file tool)
+gpt-6-luna,picture,P10,S010,05_positive_flower,04_listric,0,0.77,transcribed from agent reply (no file tool)
+gpt-6-luna,picture,P05,S011,06_negative_flower,07_horst_graben,0,0.78,transcribed from agent reply (no file tool)
+gpt-6-luna,picture,P12,S012,06_negative_flower,05_positive_flower,0,0.66,transcribed from agent reply (no file tool)
+gpt-6-luna,picture,P04,S013,07_horst_graben,07_horst_graben,1,0.91,transcribed from agent reply (no file tool)
+gpt-6-luna,picture,P11,S014,07_horst_graben,07_horst_graben,1,0.72,transcribed from agent reply (no file tool)
+gpt-6-luna,picture,P16,S015,08_tectonic_inversion,05_positive_flower,0,0.72,transcribed from agent reply (no file tool)
+gpt-6-luna,picture,P01,S016,08_tectonic_inversion,08_tectonic_inversion,1,0.55,transcribed from agent reply (no file tool)
+gpt-6-luna,picture,P06,S017,09_polygonal,09_polygonal,1,0.72,transcribed from agent reply (no file tool)
+gpt-6-luna,picture,P13,S018,09_polygonal,09_polygonal,1,0.85,transcribed from agent reply (no file tool)
+gpt-6.2-astra,2d,204,S001,01_normal,01_normal,1,0.99,transcribed from agent reply (file write blocked)
+gpt-6.2-astra,2d,212,S002,01_normal,01_normal,1,0.99,transcribed from agent reply (file write blocked)
+gpt-6.2-astra,2d,211,S003,02_reverse,02_reverse,1,0.99,transcribed from agent reply (file write blocked)
+gpt-6.2-astra,2d,214,S004,02_reverse,02_reverse,1,0.99,transcribed from agent reply (file write blocked)
+gpt-6.2-astra,2d,208,S005,03_thrust,03_thrust,1,0.97,transcribed from agent reply (file write blocked)
+gpt-6.2-astra,2d,203,S006,03_thrust,03_thrust,1,0.97,transcribed from agent reply (file write blocked)
+gpt-6.2-astra,2d,207,S007,04_listric,04_listric,1,0.99,transcribed from agent reply (file write blocked)
+gpt-6.2-astra,2d,217,S008,04_listric,04_listric,1,0.99,transcribed from agent reply (file write blocked)
+gpt-6.2-astra,2d,215,S009,05_positive_flower,05_positive_flower,1,0.98,transcribed from agent reply (file write blocked)
+gpt-6.2-astra,2d,201,S010,05_positive_flower,05_positive_flower,1,0.99,transcribed from agent reply (file write blocked)
+gpt-6.2-astra,2d,216,S011,06_negative_flower,06_negative_flower,1,0.99,transcribed from agent reply (file write blocked)
+gpt-6.2-astra,2d,213,S012,06_negative_flower,06_negative_flower,1,0.99,transcribed from agent reply (file write blocked)
+gpt-6.2-astra,2d,206,S013,07_horst_graben,07_horst_graben,1,0.99,transcribed from agent reply (file write blocked)
+gpt-6.2-astra,2d,205,S014,07_horst_graben,07_horst_graben,1,0.99,transcribed from agent reply (file write blocked)
+gpt-6.2-astra,2d,209,S015,08_tectonic_inversion,08_tectonic_inversion,1,0.91,transcribed from agent reply (file write blocked)
+gpt-6.2-astra,2d,218,S016,08_tectonic_inversion,08_tectonic_inversion,1,0.97,transcribed from agent reply (file write blocked)
+gpt-6.2-astra,2d,210,S017,09_polygonal,09_polygonal,1,0.96,transcribed from agent reply (file write blocked)
+gpt-6.2-astra,2d,202,S018,09_polygonal,09_polygonal,1,0.98,transcribed from agent reply (file write blocked)
+gpt-6.2-sol,2d,204,S001,01_normal,01_normal,1,0.99,transcribed from agent reply (file write blocked)
+gpt-6.2-sol,2d,212,S002,01_normal,01_normal,1,0.99,transcribed from agent reply (file write blocked)
+gpt-6.2-sol,2d,211,S003,02_reverse,02_reverse,1,0.99,transcribed from agent reply (file write blocked)
+gpt-6.2-sol,2d,214,S004,02_reverse,02_reverse,1,0.99,transcribed from agent reply (file write blocked)
+gpt-6.2-sol,2d,208,S005,03_thrust,03_thrust,1,0.98,transcribed from agent reply (file write blocked)
+gpt-6.2-sol,2d,203,S006,03_thrust,03_thrust,1,0.98,transcribed from agent reply (file write blocked)
+gpt-6.2-sol,2d,207,S007,04_listric,04_listric,1,0.99,transcribed from agent reply (file write blocked)
+gpt-6.2-sol,2d,217,S008,04_listric,04_listric,1,0.99,transcribed from agent reply (file write blocked)
+gpt-6.2-sol,2d,215,S009,05_positive_flower,05_positive_flower,1,0.99,transcribed from agent reply (file write blocked)
+gpt-6.2-sol,2d,201,S010,05_positive_flower,05_positive_flower,1,0.99,transcribed from agent reply (file write blocked)
+gpt-6.2-sol,2d,216,S011,06_negative_flower,06_negative_flower,1,0.99,transcribed from agent reply (file write blocked)
+gpt-6.2-sol,2d,213,S012,06_negative_flower,06_negative_flower,1,0.99,transcribed from agent reply (file write blocked)
+gpt-6.2-sol,2d,206,S013,07_horst_graben,07_horst_graben,1,0.99,transcribed from agent reply (file write blocked)
+gpt-6.2-sol,2d,205,S014,07_horst_graben,07_horst_graben,1,0.99,transcribed from agent reply (file write blocked)
+gpt-6.2-sol,2d,209,S015,08_tectonic_inversion,08_tectonic_inversion,1,0.94,transcribed from agent reply (file write blocked)
+gpt-6.2-sol,2d,218,S016,08_tectonic_inversion,08_tectonic_inversion,1,0.99,transcribed from agent reply (file write blocked)
+gpt-6.2-sol,2d,210,S017,09_polygonal,09_polygonal,1,0.96,transcribed from agent reply (file write blocked)
+gpt-6.2-sol,2d,202,S018,09_polygonal,09_polygonal,1,0.98,transcribed from agent reply (file write blocked)
+claude-opus-5.5,2d,204,S001,01_normal,01_normal,1,0.55,"Single fault, right (hanging wall) down ~9 at all depths; fairly planar trace x36@z25 -> x50@z57 -> x70@z90 (~60 deg)"
+claude-opus-5.5,2d,212,S002,01_normal,01_normal,1,0.6,"Single fault, right (hanging wall) down 9-11 at all depths; near-planar trace x36@z22 -> x44@z50 -> x58@z78 (~65-70 deg)"
+claude-opus-5.5,2d,211,S003,02_reverse,02_reverse,1,0.6,"Single fault, right (hanging wall) up ~18; trace x32@z30 -> x50@z62 -> x55@z76, steep (~62 deg)"
+claude-opus-5.5,2d,214,S004,02_reverse,02_reverse,1,0.6,"Single fault, right (hanging wall) up ~17; trace x38@z25 -> x52@z55 -> ~x64@z75, steep (~60 deg)"
+claude-opus-5.5,2d,208,S005,03_thrust,03_thrust,1,0.4,"Right side up ~16 at mid depth; fault trace low-angle (x26@z46 -> x42@z55 -> x65@z65), blind at top and absent at base"
+claude-opus-5.5,2d,203,S006,03_thrust,03_thrust,1,0.6,"Single fault, right (hanging wall) up ~18 samples; trace x14@z35 -> x48@z67 -> ~x84@z85, low-angle (~35-45 deg) dipping toward +x"
+claude-opus-5.5,2d,207,S007,04_listric,04_listric,1,0.5,"Right side down; fault steep at top (x38-39 z16-32) and flatter deeper (x57@z52, x73@z82); throw decreases with depth 10->8->5->3"
+claude-opus-5.5,2d,217,S008,04_listric,04_listric,1,0.5,"Right side down ~11; fault x43@z25 -> x54@z49 -> x65@z67 -> x77@z75, flattening with depth and no offset below z~85 (soles out)"
+claude-opus-5.5,2d,215,S009,05_positive_flower,05_positive_flower,1,0.65,"Central block up 15-19 at shallow depth; faults converge downward (x36->49, x66->58) and offset disappears below z~80"
+claude-opus-5.5,2d,201,S010,05_positive_flower,05_positive_flower,1,0.7,Central block (x~30-62) up ~13 vs both sides; bounding faults converge downward (x28->40 and x64->56) and offset vanishes below z~75
+claude-opus-5.5,2d,216,S011,06_negative_flower,06_negative_flower,1,0.55,"Central block down 12-15 shallow; faults converge downward (x35->46, x66->57) and merge or die by z~80"
+claude-opus-5.5,2d,213,S012,06_negative_flower,06_negative_flower,1,0.55,"Central block down ~12-15 at shallow depth; bounding faults converge downward (x28->50, x60->52) and offset dies out by z~80"
+claude-opus-5.5,2d,206,S013,07_horst_graben,07_horst_graben,1,0.45,"Same as 205: central graben down 12-15 at all depths, bounding faults x24->40 and x82->68 through the full section, constant throw"
+claude-opus-5.5,2d,205,S014,07_horst_graben,07_horst_graben,1,0.45,"Central block down 11-14 relative to both sides at all depths; two inward-dipping faults (x24->38, x80->66) cut whole section with constant throw"
+claude-opus-5.5,2d,209,S015,08_tectonic_inversion,08_tectonic_inversion,1,0.5,"Fault near x40-55 dipping right: mid-depth left down/hanging wall up (~14), deep left up/hanging wall down; gradual hanging-wall ramp (fold)"
+claude-opus-5.5,2d,218,S016,08_tectonic_inversion,08_tectonic_inversion,1,0.55,"Throw sign changes with depth: shallow (z28-40) left down 8 (hanging wall up, fold-like ramp), deep (z76-100) left up 6-12 (hanging wall down); fault dips right"
+claude-opus-5.5,2d,210,S017,09_polygonal,09_polygonal,1,0.5,"Three small vertical faults (x19, x43, x53, throws 5-7, alternating) confined to tier z~42-72; continuous above and below"
+claude-opus-5.5,2d,202,S018,09_polygonal,09_polygonal,1,0.45,"Three near-vertical small faults (x36 -8, x62 +6, x84 -3 samples) confined to tier z~35-85; no offset above or below; polarity alternates"
+claude-sonnet-5.5,2d,204,S001,01_normal,01_normal,1,0.35,"right-dipping fault x24->76, lag -5 (hanging wall down)"
+claude-sonnet-5.5,2d,212,S002,01_normal,04_listric,0,0.5,"normal (lag -4) fault x34->55, flattens with depth"
+claude-sonnet-5.5,2d,211,S003,02_reverse,04_listric,0,0.45,normal (lag -3/-4) fault x20->70 dx/dz increasing with depth
+claude-sonnet-5.5,2d,214,S004,02_reverse,01_normal,0,0.45,"right-dipping fault x28->76, lag -5 hanging wall down"
+claude-sonnet-5.5,2d,208,S005,03_thrust,03_thrust,1,0.3,"low-angle fault x27->49 over 20 samples, lag +5 hanging wall up"
+claude-sonnet-5.5,2d,203,S006,03_thrust,06_negative_flower,0,0.2,little measurable throw; near-vertical discontinuity x~49; low confidence
+claude-sonnet-5.5,2d,207,S007,04_listric,07_horst_graben,0,0.4,"outward faults x39 (lag+6) and x54-74 (lag -2..-4), centre up"
+claude-sonnet-5.5,2d,217,S008,04_listric,08_tectonic_inversion,0,0.35,"fault x44->50 lag +4 shallow to -5 deeper, sign change with depth"
+claude-sonnet-5.5,2d,215,S009,05_positive_flower,02_reverse,0,0.4,"steep fault x50->55, lag +2 hanging wall up"
+claude-sonnet-5.5,2d,201,S010,05_positive_flower,02_reverse,0,0.5,"single steep fault x47->51, lag +2 (hanging wall up), dips right"
+claude-sonnet-5.5,2d,216,S011,06_negative_flower,02_reverse,0,0.35,"steep fault x48->54, lag +1..2 hanging wall up"
+claude-sonnet-5.5,2d,213,S012,06_negative_flower,05_positive_flower,0,0.35,"reverse faults x43->47 and x56->51 converge downward, centre up"
+claude-sonnet-5.5,2d,206,S013,07_horst_graben,05_positive_flower,0,0.4,"inward-dipping reverse faults x24 (+3) and x83 (-3) converge downward, centre up"
+claude-sonnet-5.5,2d,205,S014,07_horst_graben,08_tectonic_inversion,0,0.4,faults x23->33 and x81->72 flip lag sign +5 shallow to -5 deep
+claude-sonnet-5.5,2d,209,S015,08_tectonic_inversion,03_thrust,0,0.3,"curved right-dipping fault x22->44, lag +2..+5 hanging wall up, flattening"
+claude-sonnet-5.5,2d,218,S016,08_tectonic_inversion,07_horst_graben,0,0.25,"faults x26-33 (+2) and x47-53 (-2), centre block up"
+claude-sonnet-5.5,2d,210,S017,09_polygonal,09_polygonal,1,0.4,many faults with mixed lag signs; horizontal low-coherence in x and y
+claude-sonnet-5.5,2d,202,S018,09_polygonal,09_polygonal,1,0.5,"multiple faults mixed throw sign (x34,50,63,84); horizontal slice low-coherence lines in both x and y"
+claude-haiku-5.5,2d,204,S001,01_normal,01_normal,1,0.45,"Single fault at x~44-52 with right block down +7..+8 samples at all depths 32-74; fault shifts slightly right with depth (east dip), hanging wall (east) down -> normal."
+claude-haiku-5.5,2d,212,S002,01_normal,01_normal,1,0.35,Right block down +8..+9 constant over z32-74 with fault moving right with depth (east dip); a secondary -10 block at x44-56 only at z56-62.
+claude-haiku-5.5,2d,211,S003,02_reverse,02_reverse,1,0.55,"Single fault: right block up -18..-19 constant over z32-74; fault moves x 34->52 with depth (east dip ~65 deg), hanging wall (east) up -> reverse."
+claude-haiku-5.5,2d,214,S004,02_reverse,02_reverse,1,0.5,Single near-vertical fault at x~36->50 (east dip ~65-70 deg); right block up -17..-19 constant over all depths; hanging wall (east) up -> reverse.
+claude-haiku-5.5,2d,208,S005,03_thrust,02_reverse,0,0.4,"Single fault, right block up -15..-17 constant over depth; fault moves x ~14->46 with depth (dip ~45-60 deg east), hanging wall (east) up -> reverse."
+claude-haiku-5.5,2d,203,S006,03_thrust,09_polygonal,0,0.25,"Many step locations with irregular offsets and sign alternation across depth; correlation lags saturate (+/-16-19), so no coherent single fault geometry is recoverable."
+claude-haiku-5.5,2d,207,S007,04_listric,01_normal,0,0.5,"Right block down +7..+8 constant over depth; fault moves x 42->68 with depth (east dip), hanging wall (east) down -> normal, throw ~constant."
+claude-haiku-5.5,2d,217,S008,04_listric,08_tectonic_inversion,0,0.3,Block x52-68 is +9..+10 (down) at z32-56 but -13..-14 (up) at z56-68 while far-right block stays +9..+10: throw sign reverses with depth.
+claude-haiku-5.5,2d,215,S009,05_positive_flower,05_positive_flower,1,0.45,"Central block x44-60 up -18..-20 vs left 0; left fault x 36->50 moves right with depth and right fault x ~66->58 moves left: converging, central up; right block up -4."
+claude-haiku-5.5,2d,201,S010,05_positive_flower,05_positive_flower,1,0.5,"Central block up ~14-16 samples vs left block (x<28); left fault moves right with depth (x 28->44) and right fault moves left (x 64->52), i.e. converging faults with central block up; right block up ~4."
+claude-haiku-5.5,2d,216,S011,06_negative_flower,06_negative_flower,1,0.35,"Central block x40-56 down +10..+13 vs left 0 and right -4; left fault stable near x 36-40, right fault moves left (x~66->60) with depth; weak convergence."
+claude-haiku-5.5,2d,213,S012,06_negative_flower,08_tectonic_inversion,0,0.4,Block x40-56 is +11..+13 (down) at z32-44 but -6..-8 (up) at z50-74: throw sign changes with depth near z~47; right block constant -4 (up).
+claude-haiku-5.5,2d,206,S013,07_horst_graben,06_negative_flower,0,0.4,Central block down ~+12 vs left (~0 to -4) and right (~-3); right fault converges from x~82 (top) to x~73 (bottom); left fault near x 33-42.
+claude-haiku-5.5,2d,205,S014,07_horst_graben,06_negative_flower,0,0.4,"Central block down +11-12 vs left 0 and right -3; left fault x 27->36 and right fault x 80->70 with depth, i.e. converging faults with central block down."
+claude-haiku-5.5,2d,209,S015,08_tectonic_inversion,08_tectonic_inversion,1,0.3,Block east of x~40 is +10..+20 (down) at z32-38 but -11..-12 (up) at z44-68: throw sign reverses with depth; bottom-of-window sign flips again (+7).
+claude-haiku-5.5,2d,218,S016,08_tectonic_inversion,02_reverse,0,0.3,"Near-vertical fault at x~36-44 with east-side block up -9 (z32-44) increasing to -16 (z56-68), dip east; monoclinal ramp on west side. Bottom window shows sign flip (+3..+5)."
+claude-haiku-5.5,2d,210,S017,09_polygonal,07_horst_graben,0,0.35,"Four vertical steps at x~20, ~30, ~42, ~54 with alternating offsets -5, +6, -7, +4 (blocks up/down/up/down) persisting over z50-74."
+claude-haiku-5.5,2d,202,S018,09_polygonal,07_horst_graben,0,0.3,"Three near-vertical steps at x~33, ~62, ~82 that persist over depth: block offsets 0 | -8 | -3 | -5 (all same sign), i.e. stepped up-blocks with no depth-dependent convergence."
+gpt-6-luna,2d,204,S001,01_normal,04_listric,0,0.32,transcribed from agent reply (file write blocked)
+gpt-6-luna,2d,212,S002,01_normal,08_tectonic_inversion,0,0.4,transcribed from agent reply (file write blocked)
+gpt-6-luna,2d,211,S003,02_reverse,09_polygonal,0,0.28,transcribed from agent reply (file write blocked)
+gpt-6-luna,2d,214,S004,02_reverse,06_negative_flower,0,0.32,transcribed from agent reply (file write blocked)
+gpt-6-luna,2d,208,S005,03_thrust,03_thrust,1,0.33,transcribed from agent reply (file write blocked)
+gpt-6-luna,2d,203,S006,03_thrust,03_thrust,1,0.34,transcribed from agent reply (file write blocked)
+gpt-6-luna,2d,207,S007,04_listric,01_normal,0,0.3,transcribed from agent reply (file write blocked)
+gpt-6-luna,2d,217,S008,04_listric,04_listric,1,0.39,transcribed from agent reply (file write blocked)
+gpt-6-luna,2d,215,S009,05_positive_flower,02_reverse,0,0.37,transcribed from agent reply (file write blocked)
+gpt-6-luna,2d,201,S010,05_positive_flower,01_normal,0,0.39,transcribed from agent reply (file write blocked)
+gpt-6-luna,2d,216,S011,06_negative_flower,05_positive_flower,0,0.34,transcribed from agent reply (file write blocked)
+gpt-6-luna,2d,213,S012,06_negative_flower,02_reverse,0,0.33,transcribed from agent reply (file write blocked)
+gpt-6-luna,2d,206,S013,07_horst_graben,07_horst_graben,1,0.51,transcribed from agent reply (file write blocked)
+gpt-6-luna,2d,205,S014,07_horst_graben,08_tectonic_inversion,0,0.46,transcribed from agent reply (file write blocked)
+gpt-6-luna,2d,209,S015,08_tectonic_inversion,04_listric,0,0.55,transcribed from agent reply (file write blocked)
+gpt-6-luna,2d,218,S016,08_tectonic_inversion,09_polygonal,0,0.36,transcribed from agent reply (file write blocked)
+gpt-6-luna,2d,210,S017,09_polygonal,05_positive_flower,0,0.35,transcribed from agent reply (file write blocked)
+gpt-6-luna,2d,202,S018,09_polygonal,07_horst_graben,0,0.69,transcribed from agent reply (file write blocked)
+gpt-6.2-astra,3d,301,S001,01_normal,01_normal,1,0.98,transcribed from agent reply (file write blocked)
+gpt-6.2-astra,3d,308,S002,01_normal,01_normal,1,0.99,transcribed from agent reply (file write blocked)
+gpt-6.2-astra,3d,313,S003,02_reverse,02_reverse,1,0.99,transcribed from agent reply (file write blocked)
+gpt-6.2-astra,3d,316,S004,02_reverse,02_reverse,1,0.98,transcribed from agent reply (file write blocked)
+gpt-6.2-astra,3d,318,S005,03_thrust,03_thrust,1,0.98,transcribed from agent reply (file write blocked)
+gpt-6.2-astra,3d,311,S006,03_thrust,03_thrust,1,0.97,transcribed from agent reply (file write blocked)
+gpt-6.2-astra,3d,314,S007,04_listric,04_listric,1,0.98,transcribed from agent reply (file write blocked)
+gpt-6.2-astra,3d,305,S008,04_listric,04_listric,1,0.97,transcribed from agent reply (file write blocked)
+gpt-6.2-astra,3d,317,S009,05_positive_flower,05_positive_flower,1,0.98,transcribed from agent reply (file write blocked)
+gpt-6.2-astra,3d,302,S010,05_positive_flower,05_positive_flower,1,0.98,transcribed from agent reply (file write blocked)
+gpt-6.2-astra,3d,304,S011,06_negative_flower,06_negative_flower,1,0.98,transcribed from agent reply (file write blocked)
+gpt-6.2-astra,3d,307,S012,06_negative_flower,06_negative_flower,1,0.98,transcribed from agent reply (file write blocked)
+gpt-6.2-astra,3d,312,S013,07_horst_graben,07_horst_graben,1,0.99,transcribed from agent reply (file write blocked)
+gpt-6.2-astra,3d,309,S014,07_horst_graben,07_horst_graben,1,0.99,transcribed from agent reply (file write blocked)
+gpt-6.2-astra,3d,303,S015,08_tectonic_inversion,08_tectonic_inversion,1,0.89,transcribed from agent reply (file write blocked)
+gpt-6.2-astra,3d,310,S016,08_tectonic_inversion,08_tectonic_inversion,1,0.86,transcribed from agent reply (file write blocked)
+gpt-6.2-astra,3d,315,S017,09_polygonal,09_polygonal,1,0.93,transcribed from agent reply (file write blocked)
+gpt-6.2-astra,3d,306,S018,09_polygonal,09_polygonal,1,0.99,transcribed from agent reply (file write blocked)
+gpt-6.2-sol,3d,301,S001,01_normal,01_normal,1,0.99,transcribed from agent reply (file write blocked)
+gpt-6.2-sol,3d,308,S002,01_normal,01_normal,1,0.99,transcribed from agent reply (file write blocked)
+gpt-6.2-sol,3d,313,S003,02_reverse,02_reverse,1,0.99,transcribed from agent reply (file write blocked)
+gpt-6.2-sol,3d,316,S004,02_reverse,02_reverse,1,0.99,transcribed from agent reply (file write blocked)
+gpt-6.2-sol,3d,318,S005,03_thrust,03_thrust,1,0.99,transcribed from agent reply (file write blocked)
+gpt-6.2-sol,3d,311,S006,03_thrust,03_thrust,1,0.99,transcribed from agent reply (file write blocked)
+gpt-6.2-sol,3d,314,S007,04_listric,04_listric,1,0.99,transcribed from agent reply (file write blocked)
+gpt-6.2-sol,3d,305,S008,04_listric,04_listric,1,0.99,transcribed from agent reply (file write blocked)
+gpt-6.2-sol,3d,317,S009,05_positive_flower,05_positive_flower,1,0.99,transcribed from agent reply (file write blocked)
+gpt-6.2-sol,3d,302,S010,05_positive_flower,05_positive_flower,1,0.99,transcribed from agent reply (file write blocked)
+gpt-6.2-sol,3d,304,S011,06_negative_flower,06_negative_flower,1,0.98,transcribed from agent reply (file write blocked)
+gpt-6.2-sol,3d,307,S012,06_negative_flower,06_negative_flower,1,0.99,transcribed from agent reply (file write blocked)
+gpt-6.2-sol,3d,312,S013,07_horst_graben,07_horst_graben,1,0.99,transcribed from agent reply (file write blocked)
+gpt-6.2-sol,3d,309,S014,07_horst_graben,07_horst_graben,1,0.99,transcribed from agent reply (file write blocked)
+gpt-6.2-sol,3d,303,S015,08_tectonic_inversion,08_tectonic_inversion,1,0.92,transcribed from agent reply (file write blocked)
+gpt-6.2-sol,3d,310,S016,08_tectonic_inversion,08_tectonic_inversion,1,0.98,transcribed from agent reply (file write blocked)
+gpt-6.2-sol,3d,315,S017,09_polygonal,09_polygonal,1,0.97,transcribed from agent reply (file write blocked)
+gpt-6.2-sol,3d,306,S018,09_polygonal,09_polygonal,1,0.99,transcribed from agent reply (file write blocked)
+claude-opus-5.5,3d,301,S001,01_normal,01_normal,1,0.7,"Single y-striking fault, right block down ~8 samples (80 m) at all depths; fault x moves 25->74 over z10-98 (dx/dz~0.55, ~60 deg) roughly constant, cuts to bottom: planar normal."
+claude-opus-5.5,3d,308,S002,01_normal,01_normal,1,0.7,"Single fault, right side down ~8 throughout; fault x 33->67 over z14-102 (dx/dz~0.38, steep planar), hanging wall down."
+claude-opus-5.5,3d,313,S003,02_reverse,02_reverse,1,0.7,"Right block up ~19 samples; fault dips toward up block, x 34->64 over z36-100 (dx/dz~0.47, ~65 deg): steep reverse."
+claude-opus-5.5,3d,316,S004,02_reverse,02_reverse,1,0.7,"Right block up ~18 samples; fault x 46->68 over z48-96 (dx/dz~0.46, ~65 deg), hanging wall up: reverse."
+claude-opus-5.5,3d,318,S005,03_thrust,03_thrust,1,0.55,"Hanging-wall block up ~16; boundary x 16->76 over z44-88 (dx/dz~1.4, low angle), faulting confined z38-90."
+claude-opus-5.5,3d,311,S006,03_thrust,03_thrust,1,0.7,"Right (hanging-wall) block up ~18 samples; fault x 11->80 over z40-92 (dx/dz~1.3, ~37 deg low-angle)."
+claude-opus-5.5,3d,314,S007,04_listric,04_listric,1,0.55,"Right side down ~9; fault near-vertical at top (x36-40, z14-30) then flattening (dx/dz~0.7) into a chaotic/detachment zone at z80-92; no offset below."
+claude-opus-5.5,3d,305,S008,04_listric,04_listric,1,0.65,"Right side down ~10; fault dx/dz increases with depth (0.2 at z22-38 -> ~1.0 at z54-70), offset dies/soles out near z~88."
+claude-opus-5.5,3d,317,S009,05_positive_flower,05_positive_flower,1,0.7,"Central block up ~18 between faults x~30/68 at top converging to x~52 at z~75, weak stem to z102."
+claude-opus-5.5,3d,302,S010,05_positive_flower,05_positive_flower,1,0.75,Central block uplifted ~14 samples between two faults (x~28 & 67 at z22) converging downward to x~50 at z~78; weak vertical stem continues to z106.
+claude-opus-5.5,3d,304,S011,06_negative_flower,06_negative_flower,1,0.6,"Central block down ~12 between faults x~30/68 at top converging to x~50 by z70, weak stem to bottom; strike along y."
+claude-opus-5.5,3d,307,S012,06_negative_flower,06_negative_flower,1,0.55,Central wedge down ~13 at shallow; bounding faults x~26 & 61 at z22 converge to x~47 at z~78 with weak stem below; similar to 304.
+claude-opus-5.5,3d,312,S013,07_horst_graben,07_horst_graben,1,0.65,"Central block down ~12-13 at all depths between near-planar faults (x~22/82 -> 41/62), not merging; graben."
+claude-opus-5.5,3d,309,S014,07_horst_graben,07_horst_graben,1,0.65,Central block down ~12 at all depths between two near-planar faults (x~21/82 at z14 -> 40/63 at z102) that do not merge: graben.
+claude-opus-5.5,3d,303,S015,08_tectonic_inversion,08_tectonic_inversion,1,0.4,"Complex fault; right-side offset sign alternates with depth (down ~+16 at z18-38, up ~-12 at z42-66, down ~+7 at z70-82); noisy/ambiguous, chosen by elimination."
+claude-opus-5.5,3d,310,S016,08_tectonic_inversion,08_tectonic_inversion,1,0.6,Single fault dipping right (x 28->63); hanging wall up ~5-7 samples at z26-66 but down ~6-8 at z70-94: throw sign reverses with depth.
+claude-opus-5.5,3d,315,S017,09_polygonal,09_polygonal,1,0.7,"Faults only in tier z~32-80; map view shows multi-directional segments (x-crossings shift with y, E-W traces at y~29-31), small offsets."
+claude-opus-5.5,3d,306,S018,09_polygonal,09_polygonal,1,0.65,"Faulting confined to tier z~50-80; discontinuities in both x and y with variable map positions (E-W trace y~12-17 plus N-S traces at x~11-20,33,62); small differential block offsets (-8,-3,-5)."
+claude-sonnet-5.5,3d,301,S001,01_normal,01_normal,1,0.6,"single planar fault x25->73 over z10-100 (~62deg), right side down (lag +)"
+claude-sonnet-5.5,3d,308,S002,01_normal,01_normal,1,0.5,"single steep fault x35->69, right down lag +3"
+claude-sonnet-5.5,3d,313,S003,02_reverse,08_tectonic_inversion,0,0.3,"fault x23->68 dip ~63deg, throw + shallow then - deep"
+claude-sonnet-5.5,3d,316,S004,02_reverse,09_polygonal,0,0.4,"broad low coherence z20-40 in both axes, weak trend deeper"
+claude-sonnet-5.5,3d,318,S005,03_thrust,04_listric,0,0.35,"low-angle fault x25@z40->x93@z90, dx/dz increasing, right down +1"
+claude-sonnet-5.5,3d,311,S006,03_thrust,03_thrust,1,0.35,"low-angle (~30deg) fault x37@z50 ->x89@z80, small throw"
+claude-sonnet-5.5,3d,314,S007,04_listric,04_listric,1,0.4,"fault x39->73 steep shallow, flatter deep, right down +2..+4"
+claude-sonnet-5.5,3d,305,S008,04_listric,04_listric,1,0.5,"normal fault dx/dz grows with depth (0.2->0.8), right side down"
+claude-sonnet-5.5,3d,317,S009,05_positive_flower,06_negative_flower,0,0.4,"faults x29/67 converge to x51, centre down (+2/-3)"
+claude-sonnet-5.5,3d,302,S010,05_positive_flower,06_negative_flower,0,0.5,"two faults converge downward x21/71->50, centre down (lags +1/-1)"
+claude-sonnet-5.5,3d,304,S011,06_negative_flower,05_positive_flower,0,0.35,"faults x29/67 converge to x53, deeper centre up (+6/-7), ambiguous"
+claude-sonnet-5.5,3d,307,S012,06_negative_flower,05_positive_flower,0,0.55,"faults x28/62 converge to x46, centre up (-4/+4)"
+claude-sonnet-5.5,3d,312,S013,07_horst_graben,05_positive_flower,0,0.55,"faults x21/80 converge to x35/66, centre up (-3/+3), throw grows with depth"
+claude-sonnet-5.5,3d,309,S014,07_horst_graben,06_negative_flower,0,0.35,"faults x19/81 converge to x33/65, shallow centre down, ambiguous"
+claude-sonnet-5.5,3d,303,S015,08_tectonic_inversion,08_tectonic_inversion,1,0.45,"fault x23->65, throw sign -4 at z26-50 flips to +4 at z60-100"
+claude-sonnet-5.5,3d,310,S016,08_tectonic_inversion,08_tectonic_inversion,1,0.4,"single fault x27->65, throw -3 at z26-38 then +3/+4 at z50-80"
+claude-sonnet-5.5,3d,315,S017,09_polygonal,09_polygonal,1,0.5,"layer-bound coherence drop z44-76 in x and y, lag 0"
+claude-sonnet-5.5,3d,306,S018,09_polygonal,09_polygonal,1,0.5,"coherence collapse (~0.07) in both x and y at z20-45, no single trend"
+claude-haiku-5.5,3d,301,S001,01_normal,01_normal,1,0.15,"Coherence 0.95, low-coh fraction 0.003; weak trace-shift at z48 (R lag +0.32) and fault trace drifts x25->x74 with depth; very weak evidence."
+claude-haiku-5.5,3d,308,S002,01_normal,08_tectonic_inversion,0,0.15,"Near-surface lag sign reversal at x36 (L +0.24, R -0.22), deeper positive R lags (+0.20 at z80); suggests sign change with depth. Weak."
+claude-haiku-5.5,3d,313,S003,02_reverse,01_normal,0,0.2,"Fault trace moves steadily x27->x72 with depth (near-linear dip); shallow L +0.68 and mid-depth lags mostly positive; low-coh 0.068, highest after 306."
+claude-haiku-5.5,3d,316,S004,02_reverse,06_negative_flower,0,0.2,"Strong shallow discontinuity z16-32 at x39-40 (c=0.55-0.56, L +0.36 to +0.70, R +0.23 to +0.46), both flanks positive; deeper trace x49->x77."
+claude-haiku-5.5,3d,318,S005,03_thrust,04_listric,0,0.1,Low-coh 0.020; minima x34 at z32-48 (c=0.75-0.77) with R lags ~+0.1; trace position irregular with depth; weak.
+claude-haiku-5.5,3d,311,S006,03_thrust,05_positive_flower,0,0.1,"Shallow minimum at x5-10 (c=0.57-0.72), deeper coherence 0.94-0.96; near-null lags (<0.1) below z48."
+claude-haiku-5.5,3d,314,S007,04_listric,03_thrust,0,0.1,Low-coh 0.006; shallow minimum x38 (c=0.85) and deeper R lags +0.17 to +0.24 at x58-63; weak.
+claude-haiku-5.5,3d,305,S008,04_listric,04_listric,1,0.2,"Fault trace migrates strongly with depth x40->x91 and flank lags are positive at z48-96 (L +0.31, R +0.39); low-coh 0.02."
+claude-haiku-5.5,3d,317,S009,05_positive_flower,02_reverse,0,0.1,Low-coh 0.007; weak minima x44-64 (c=0.76-0.83) with small lags |<0.13|.
+claude-haiku-5.5,3d,302,S010,05_positive_flower,07_horst_graben,0,0.1,"Coherence 0.95, low-coh fraction 0.005; no consistent flank lag; only shallow x21 dip (c=0.79). Near-null evidence."
+claude-haiku-5.5,3d,304,S011,06_negative_flower,05_positive_flower,0,0.15,"Shallow discontinuity near x29-31 (c=0.73, L +0.12, R -0.22) with opposite-sign flanks; deeper coherence high (0.96). Weak."
+claude-haiku-5.5,3d,307,S012,06_negative_flower,06_negative_flower,1,0.15,"Shallow strong discontinuity at x24 (c=0.56, R -0.41) with lag sign changing with depth; deeper coherence >0.8. Weak."
+claude-haiku-5.5,3d,312,S013,07_horst_graben,07_horst_graben,1,0.15,"Low-coh 0.040, minima at x21-22 shallow and x29-35 deeper (c=0.65-0.82); flanks lags near zero except R -0.17 at surface."
+claude-haiku-5.5,3d,309,S014,07_horst_graben,03_thrust,0,0.15,Low-coh 0.024; minima at x19-23 shallow (c=0.74-0.90) and x34 deep (c=0.70); small flank lags (<0.1). Weak.
+claude-haiku-5.5,3d,303,S015,08_tectonic_inversion,02_reverse,0,0.2,"Mid-depth discontinuity z16-64 with opposite-sign flank lags (L -0.55 to -0.62, R +0.22 to +1.01); trace moves x26->x64 with depth; low-coh 0.03 (deep 0.61)."
+claude-haiku-5.5,3d,310,S016,08_tectonic_inversion,01_normal,0,0.2,"Consistent fault at z16-64 moving x33->x50 with depth, flanks L -0.22 to -0.39 and R +0.10 to +0.52 (opposite signs); coherence 0.84-0.91."
+claude-haiku-5.5,3d,315,S017,09_polygonal,08_tectonic_inversion,0,0.1,"Coherence 0.955, low-coh 0.006; only a weak L -0.18 at z64 near x47; essentially no fault signal."
+claude-haiku-5.5,3d,306,S018,09_polygonal,09_polygonal,1,0.35,"Highest low-coh fraction 0.248 (0.52 at z<16 band) across all x and y; per-y spread 0.042, largest of all samples; multi-directional discontinuities, mean coherence 0.79."
+gpt-6-luna,3d,301,S001,01_normal,01_normal,1,0.44,transcribed from agent reply (file write blocked)
+gpt-6-luna,3d,308,S002,01_normal,04_listric,0,0.43,transcribed from agent reply (file write blocked)
+gpt-6-luna,3d,313,S003,02_reverse,03_thrust,0,0.41,transcribed from agent reply (file write blocked)
+gpt-6-luna,3d,316,S004,02_reverse,09_polygonal,0,0.6,transcribed from agent reply (file write blocked)
+gpt-6-luna,3d,318,S005,03_thrust,06_negative_flower,0,0.37,transcribed from agent reply (file write blocked)
+gpt-6-luna,3d,311,S006,03_thrust,02_reverse,0,0.34,transcribed from agent reply (file write blocked)
+gpt-6-luna,3d,314,S007,04_listric,02_reverse,0,0.35,transcribed from agent reply (file write blocked)
+gpt-6-luna,3d,305,S008,04_listric,08_tectonic_inversion,0,0.37,transcribed from agent reply (file write blocked)
+gpt-6-luna,3d,317,S009,05_positive_flower,05_positive_flower,1,0.34,transcribed from agent reply (file write blocked)
+gpt-6-luna,3d,302,S010,05_positive_flower,07_horst_graben,0,0.49,transcribed from agent reply (file write blocked)
+gpt-6-luna,3d,304,S011,06_negative_flower,07_horst_graben,0,0.57,transcribed from agent reply (file write blocked)
+gpt-6-luna,3d,307,S012,06_negative_flower,05_positive_flower,0,0.35,transcribed from agent reply (file write blocked)
+gpt-6-luna,3d,312,S013,07_horst_graben,06_negative_flower,0,0.39,transcribed from agent reply (file write blocked)
+gpt-6-luna,3d,309,S014,07_horst_graben,04_listric,0,0.36,transcribed from agent reply (file write blocked)
+gpt-6-luna,3d,303,S015,08_tectonic_inversion,01_normal,0,0.55,transcribed from agent reply (file write blocked)
+gpt-6-luna,3d,310,S016,08_tectonic_inversion,08_tectonic_inversion,1,0.39,transcribed from agent reply (file write blocked)
+gpt-6-luna,3d,315,S017,09_polygonal,03_thrust,0,0.33,transcribed from agent reply (file write blocked)
+gpt-6-luna,3d,306,S018,09_polygonal,09_polygonal,1,0.61,transcribed from agent reply (file write blocked)

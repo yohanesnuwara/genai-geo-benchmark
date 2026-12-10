@@ -1,0 +1,22 @@
+[
+  {
+    "class_id": "06_negative_flower",
+    "sample_id": "ordos_b",
+    "doi": "10.3390/app152312821",
+    "figure": "3b",
+    "role": "reference_interpreted",
+    "image_url": "https://mdpi-res.com/applsci/applsci-15-12821/article_deploy/html/images/applsci-15-12821-g003-550.jpg",
+    "preview_width": 550,
+    "preview_height": 379,
+    "crop_pixels": [
+      39,
+      209,
+      273,
+      371
+    ],
+    "evidence": "Caption explicitly identifies negative flower structure.",
+    "warning": "Class text is embedded in image; do not use as blind input.",
+    "download_status": "not_downloaded",
+    "license": "Article open access; verify figure-specific third-party rights before reuse"
+  }
+]

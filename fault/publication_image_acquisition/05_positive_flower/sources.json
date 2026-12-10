@@ -1,0 +1,22 @@
+[
+  {
+    "class_id": "05_positive_flower",
+    "sample_id": "ordos_a",
+    "doi": "10.3390/app152312821",
+    "figure": "3a",
+    "role": "reference_interpreted",
+    "image_url": "https://mdpi-res.com/applsci/applsci-15-12821/article_deploy/html/images/applsci-15-12821-g003-550.jpg",
+    "preview_width": 550,
+    "preview_height": 379,
+    "crop_pixels": [
+      39,
+      21,
+      273,
+      185
+    ],
+    "evidence": "Caption explicitly identifies positive flower structure.",
+    "warning": "Class text is embedded in image; do not use as blind input.",
+    "download_status": "not_downloaded",
+    "license": "Article open access; verify figure-specific third-party rights before reuse"
+  }
+]

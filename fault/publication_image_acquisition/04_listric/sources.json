@@ -1,0 +1,62 @@
+[
+  {
+    "class_id": "04_listric",
+    "sample_id": "weixinan_a",
+    "doi": "10.3390/jmse12081392",
+    "figure": "4A",
+    "role": "reference_interpreted",
+    "image_url": "https://mdpi-res.com/jmse/jmse-12-01392/article_deploy/html/images/jmse-12-01392-g004-550.jpg",
+    "preview_width": 550,
+    "preview_height": 408,
+    "crop_pixels": [
+      18,
+      4,
+      180,
+      193
+    ],
+    "evidence": "Authors describe western and eastern fault segments as listric normal faults.",
+    "warning": "Clean counterparts in supplement S3; download separately from https://www.mdpi.com/article/10.3390/jmse12081392/s1.",
+    "download_status": "not_downloaded",
+    "license": "Article open access; verify figure-specific third-party rights before reuse"
+  },
+  {
+    "class_id": "04_listric",
+    "sample_id": "weixinan_b",
+    "doi": "10.3390/jmse12081392",
+    "figure": "4B",
+    "role": "reference_interpreted",
+    "image_url": "https://mdpi-res.com/jmse/jmse-12-01392/article_deploy/html/images/jmse-12-01392-g004-550.jpg",
+    "preview_width": 550,
+    "preview_height": 408,
+    "crop_pixels": [
+      203,
+      4,
+      363,
+      193
+    ],
+    "evidence": "Authors describe western and eastern fault segments as listric normal faults.",
+    "warning": "Clean counterparts in supplement S3; download separately from https://www.mdpi.com/article/10.3390/jmse12081392/s1.",
+    "download_status": "not_downloaded",
+    "license": "Article open access; verify figure-specific third-party rights before reuse"
+  },
+  {
+    "class_id": "04_listric",
+    "sample_id": "weixinan_f",
+    "doi": "10.3390/jmse12081392",
+    "figure": "4F",
+    "role": "reference_interpreted",
+    "image_url": "https://mdpi-res.com/jmse/jmse-12-01392/article_deploy/html/images/jmse-12-01392-g004-550.jpg",
+    "preview_width": 550,
+    "preview_height": 408,
+    "crop_pixels": [
+      387,
+      208,
+      547,
+      405
+    ],
+    "evidence": "Authors describe western and eastern fault segments as listric normal faults.",
+    "warning": "Clean counterparts in supplement S3; download separately from https://www.mdpi.com/article/10.3390/jmse12081392/s1.",
+    "download_status": "not_downloaded",
+    "license": "Article open access; verify figure-specific third-party rights before reuse"
+  }
+]

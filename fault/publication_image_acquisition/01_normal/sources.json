@@ -1,0 +1,42 @@
+[
+  {
+    "class_id": "01_normal",
+    "sample_id": "wrona2023_a",
+    "doi": "10.5194/se-14-1181-2023",
+    "figure": "2a",
+    "role": "input_candidate",
+    "image_url": "https://se.copernicus.org/articles/14/1181/2023/se-14-1181-2023-f02-web.png",
+    "preview_width": 1000,
+    "preview_height": 739,
+    "crop_pixels": [
+      120,
+      40,
+      915,
+      333
+    ],
+    "evidence": "Study targets normal faults in northern North Sea.",
+    "warning": "Regional section; not every discontinuity individually classified; crop excludes scale bar and logo.",
+    "download_status": "not_downloaded",
+    "license": "Article open access; verify figure-specific third-party rights before reuse"
+  },
+  {
+    "class_id": "01_normal",
+    "sample_id": "wrona2023_b",
+    "doi": "10.5194/se-14-1181-2023",
+    "figure": "2b",
+    "role": "reference_binary",
+    "image_url": "https://se.copernicus.org/articles/14/1181/2023/se-14-1181-2023-f02-web.png",
+    "preview_width": 1000,
+    "preview_height": 739,
+    "crop_pixels": [
+      120,
+      408,
+      915,
+      702
+    ],
+    "evidence": "Same section, author fault traces; not class-specific pixel labels.",
+    "warning": "",
+    "download_status": "not_downloaded",
+    "license": "Article open access; verify figure-specific third-party rights before reuse"
+  }
+]

@@ -1,0 +1,442 @@
+[
+  {
+    "class_id": "01_normal",
+    "sample_id": "wrona2023_a",
+    "doi": "10.5194/se-14-1181-2023",
+    "figure": "2a",
+    "role": "input_candidate",
+    "image_url": "https://se.copernicus.org/articles/14/1181/2023/se-14-1181-2023-f02-web.png",
+    "preview_width": 1000,
+    "preview_height": 739,
+    "crop_pixels": [
+      120,
+      40,
+      915,
+      333
+    ],
+    "evidence": "Study targets normal faults in northern North Sea.",
+    "warning": "Regional section; not every discontinuity individually classified; crop excludes scale bar and logo.",
+    "download_status": "not_downloaded",
+    "license": "Article open access; verify figure-specific third-party rights before reuse"
+  },
+  {
+    "class_id": "01_normal",
+    "sample_id": "wrona2023_b",
+    "doi": "10.5194/se-14-1181-2023",
+    "figure": "2b",
+    "role": "reference_binary",
+    "image_url": "https://se.copernicus.org/articles/14/1181/2023/se-14-1181-2023-f02-web.png",
+    "preview_width": 1000,
+    "preview_height": 739,
+    "crop_pixels": [
+      120,
+      408,
+      915,
+      702
+    ],
+    "evidence": "Same section, author fault traces; not class-specific pixel labels.",
+    "warning": "",
+    "download_status": "not_downloaded",
+    "license": "Article open access; verify figure-specific third-party rights before reuse"
+  },
+  {
+    "class_id": "02_reverse",
+    "sample_id": "trompsburg_a",
+    "doi": "10.3389/feart.2022.839995",
+    "figure": "6A",
+    "role": "input_candidate",
+    "image_url": "https://www.frontiersin.org/files/Articles/839995/xml-images/feart-10-839995-g006.webp",
+    "preview_width": 1000,
+    "preview_height": 825,
+    "crop_pixels": [
+      174,
+      35,
+      335,
+      180
+    ],
+    "evidence": "Reverse fault near CMP 2250, reflector R2.",
+    "warning": "Local region crop approximately aligned to reference; retain full figure for context.",
+    "download_status": "not_downloaded",
+    "license": "Article open access; verify figure-specific third-party rights before reuse"
+  },
+  {
+    "class_id": "02_reverse",
+    "sample_id": "trompsburg_c",
+    "doi": "10.3389/feart.2022.839995",
+    "figure": "6C",
+    "role": "reference_interpreted",
+    "image_url": "https://www.frontiersin.org/files/Articles/839995/xml-images/feart-10-839995-g006.webp",
+    "preview_width": 1000,
+    "preview_height": 825,
+    "crop_pixels": [
+      174,
+      476,
+      335,
+      625
+    ],
+    "evidence": "R2 offset interpreted as reverse fault.",
+    "warning": "",
+    "download_status": "not_downloaded",
+    "license": "Article open access; verify figure-specific third-party rights before reuse"
+  },
+  {
+    "class_id": "03_thrust",
+    "sample_id": "kura_a",
+    "doi": "10.3389/feart.2023.1195767",
+    "figure": "3A",
+    "role": "input_candidate",
+    "image_url": "https://www.frontiersin.org/files/Articles/1195767/xml-images/feart-11-1195767-g003.webp",
+    "preview_width": 1000,
+    "preview_height": 786,
+    "crop_pixels": [
+      49,
+      50,
+      358,
+      154
+    ],
+    "evidence": "Western Kura thrust belt; paired interpretation shows thrusts.",
+    "warning": "Actual visible panel lettering used; caption mixes BB/CC ordering, do not use line name as ID.",
+    "download_status": "not_downloaded",
+    "license": "Article open access; verify figure-specific third-party rights before reuse"
+  },
+  {
+    "class_id": "03_thrust",
+    "sample_id": "kura_b",
+    "doi": "10.3389/feart.2023.1195767",
+    "figure": "3B",
+    "role": "reference_interpreted",
+    "image_url": "https://www.frontiersin.org/files/Articles/1195767/xml-images/feart-11-1195767-g003.webp",
+    "preview_width": 1000,
+    "preview_height": 786,
+    "crop_pixels": [
+      49,
+      232,
+      358,
+      335
+    ],
+    "evidence": "Author interpreted thrusts and associated folding.",
+    "warning": "",
+    "download_status": "not_downloaded",
+    "license": "Article open access; verify figure-specific third-party rights before reuse"
+  },
+  {
+    "class_id": "03_thrust",
+    "sample_id": "kura_c",
+    "doi": "10.3389/feart.2023.1195767",
+    "figure": "3C",
+    "role": "input_candidate",
+    "image_url": "https://www.frontiersin.org/files/Articles/1195767/xml-images/feart-11-1195767-g003.webp",
+    "preview_width": 1000,
+    "preview_height": 786,
+    "crop_pixels": [
+      48,
+      414,
+      411,
+      518
+    ],
+    "evidence": "Western Kura thrust belt; paired interpretation shows thrusts.",
+    "warning": "Actual visible panel lettering used; caption mixes BB/CC ordering, do not use line name as ID.",
+    "download_status": "not_downloaded",
+    "license": "Article open access; verify figure-specific third-party rights before reuse"
+  },
+  {
+    "class_id": "03_thrust",
+    "sample_id": "kura_d",
+    "doi": "10.3389/feart.2023.1195767",
+    "figure": "3D",
+    "role": "reference_interpreted",
+    "image_url": "https://www.frontiersin.org/files/Articles/1195767/xml-images/feart-11-1195767-g003.webp",
+    "preview_width": 1000,
+    "preview_height": 786,
+    "crop_pixels": [
+      48,
+      584,
+      411,
+      688
+    ],
+    "evidence": "Author interpreted thrusts and associated folding.",
+    "warning": "",
+    "download_status": "not_downloaded",
+    "license": "Article open access; verify figure-specific third-party rights before reuse"
+  },
+  {
+    "class_id": "03_thrust",
+    "sample_id": "kura_e",
+    "doi": "10.3389/feart.2023.1195767",
+    "figure": "3E",
+    "role": "input_candidate",
+    "image_url": "https://www.frontiersin.org/files/Articles/1195767/xml-images/feart-11-1195767-g003.webp",
+    "preview_width": 1000,
+    "preview_height": 786,
+    "crop_pixels": [
+      719,
+      49,
+      994,
+      132
+    ],
+    "evidence": "Western Kura thrust belt; paired interpretation shows thrusts.",
+    "warning": "Actual visible panel lettering used; caption mixes BB/CC ordering, do not use line name as ID.",
+    "download_status": "not_downloaded",
+    "license": "Article open access; verify figure-specific third-party rights before reuse"
+  },
+  {
+    "class_id": "03_thrust",
+    "sample_id": "kura_f",
+    "doi": "10.3389/feart.2023.1195767",
+    "figure": "3F",
+    "role": "reference_interpreted",
+    "image_url": "https://www.frontiersin.org/files/Articles/1195767/xml-images/feart-11-1195767-g003.webp",
+    "preview_width": 1000,
+    "preview_height": 786,
+    "crop_pixels": [
+      719,
+      201,
+      994,
+      298
+    ],
+    "evidence": "Author interpreted thrusts and associated folding.",
+    "warning": "",
+    "download_status": "not_downloaded",
+    "license": "Article open access; verify figure-specific third-party rights before reuse"
+  },
+  {
+    "class_id": "03_thrust",
+    "sample_id": "kura_g",
+    "doi": "10.3389/feart.2023.1195767",
+    "figure": "3G",
+    "role": "input_candidate",
+    "image_url": "https://www.frontiersin.org/files/Articles/1195767/xml-images/feart-11-1195767-g003.webp",
+    "preview_width": 1000,
+    "preview_height": 786,
+    "crop_pixels": [
+      602,
+      359,
+      995,
+      522
+    ],
+    "evidence": "Western Kura thrust belt; paired interpretation shows thrusts.",
+    "warning": "Actual visible panel lettering used; caption mixes BB/CC ordering, do not use line name as ID.",
+    "download_status": "not_downloaded",
+    "license": "Article open access; verify figure-specific third-party rights before reuse"
+  },
+  {
+    "class_id": "03_thrust",
+    "sample_id": "kura_h",
+    "doi": "10.3389/feart.2023.1195767",
+    "figure": "3H",
+    "role": "reference_interpreted",
+    "image_url": "https://www.frontiersin.org/files/Articles/1195767/xml-images/feart-11-1195767-g003.webp",
+    "preview_width": 1000,
+    "preview_height": 786,
+    "crop_pixels": [
+      602,
+      589,
+      995,
+      746
+    ],
+    "evidence": "Author interpreted thrusts and associated folding.",
+    "warning": "",
+    "download_status": "not_downloaded",
+    "license": "Article open access; verify figure-specific third-party rights before reuse"
+  },
+  {
+    "class_id": "04_listric",
+    "sample_id": "weixinan_a",
+    "doi": "10.3390/jmse12081392",
+    "figure": "4A",
+    "role": "reference_interpreted",
+    "image_url": "https://mdpi-res.com/jmse/jmse-12-01392/article_deploy/html/images/jmse-12-01392-g004-550.jpg",
+    "preview_width": 550,
+    "preview_height": 408,
+    "crop_pixels": [
+      18,
+      4,
+      180,
+      193
+    ],
+    "evidence": "Authors describe western and eastern fault segments as listric normal faults.",
+    "warning": "Clean counterparts in supplement S3; download separately from https://www.mdpi.com/article/10.3390/jmse12081392/s1.",
+    "download_status": "not_downloaded",
+    "license": "Article open access; verify figure-specific third-party rights before reuse"
+  },
+  {
+    "class_id": "04_listric",
+    "sample_id": "weixinan_b",
+    "doi": "10.3390/jmse12081392",
+    "figure": "4B",
+    "role": "reference_interpreted",
+    "image_url": "https://mdpi-res.com/jmse/jmse-12-01392/article_deploy/html/images/jmse-12-01392-g004-550.jpg",
+    "preview_width": 550,
+    "preview_height": 408,
+    "crop_pixels": [
+      203,
+      4,
+      363,
+      193
+    ],
+    "evidence": "Authors describe western and eastern fault segments as listric normal faults.",
+    "warning": "Clean counterparts in supplement S3; download separately from https://www.mdpi.com/article/10.3390/jmse12081392/s1.",
+    "download_status": "not_downloaded",
+    "license": "Article open access; verify figure-specific third-party rights before reuse"
+  },
+  {
+    "class_id": "04_listric",
+    "sample_id": "weixinan_f",
+    "doi": "10.3390/jmse12081392",
+    "figure": "4F",
+    "role": "reference_interpreted",
+    "image_url": "https://mdpi-res.com/jmse/jmse-12-01392/article_deploy/html/images/jmse-12-01392-g004-550.jpg",
+    "preview_width": 550,
+    "preview_height": 408,
+    "crop_pixels": [
+      387,
+      208,
+      547,
+      405
+    ],
+    "evidence": "Authors describe western and eastern fault segments as listric normal faults.",
+    "warning": "Clean counterparts in supplement S3; download separately from https://www.mdpi.com/article/10.3390/jmse12081392/s1.",
+    "download_status": "not_downloaded",
+    "license": "Article open access; verify figure-specific third-party rights before reuse"
+  },
+  {
+    "class_id": "05_positive_flower",
+    "sample_id": "ordos_a",
+    "doi": "10.3390/app152312821",
+    "figure": "3a",
+    "role": "reference_interpreted",
+    "image_url": "https://mdpi-res.com/applsci/applsci-15-12821/article_deploy/html/images/applsci-15-12821-g003-550.jpg",
+    "preview_width": 550,
+    "preview_height": 379,
+    "crop_pixels": [
+      39,
+      21,
+      273,
+      185
+    ],
+    "evidence": "Caption explicitly identifies positive flower structure.",
+    "warning": "Class text is embedded in image; do not use as blind input.",
+    "download_status": "not_downloaded",
+    "license": "Article open access; verify figure-specific third-party rights before reuse"
+  },
+  {
+    "class_id": "06_negative_flower",
+    "sample_id": "ordos_b",
+    "doi": "10.3390/app152312821",
+    "figure": "3b",
+    "role": "reference_interpreted",
+    "image_url": "https://mdpi-res.com/applsci/applsci-15-12821/article_deploy/html/images/applsci-15-12821-g003-550.jpg",
+    "preview_width": 550,
+    "preview_height": 379,
+    "crop_pixels": [
+      39,
+      209,
+      273,
+      371
+    ],
+    "evidence": "Caption explicitly identifies negative flower structure.",
+    "warning": "Class text is embedded in image; do not use as blind input.",
+    "download_status": "not_downloaded",
+    "license": "Article open access; verify figure-specific third-party rights before reuse"
+  },
+  {
+    "class_id": "07_horst_graben",
+    "sample_id": "pantano_b",
+    "doi": "10.3390/rs17223717",
+    "figure": "4B",
+    "role": "reference_interpreted",
+    "image_url": "https://mdpi-res.com/remotesensing/remotesensing-17-03717/article_deploy/html/images/remotesensing-17-03717-g004-550.jpg",
+    "preview_width": 550,
+    "preview_height": 204,
+    "crop_pixels": [
+      128,
+      101,
+      490,
+      193
+    ],
+    "evidence": "Fault-bounded structural depression along P2; authors describe horst/graben architecture.",
+    "warning": "Clean profiles in supplements S6/S7; crop contains colored interpretations.",
+    "download_status": "not_downloaded",
+    "license": "Article open access; verify figure-specific third-party rights before reuse"
+  },
+  {
+    "class_id": "08_tectonic_inversion",
+    "sample_id": "ligurian_a",
+    "doi": "10.3390/jmse10091176",
+    "figure": "9a",
+    "role": "reference_interpreted",
+    "image_url": "https://mdpi-res.com/jmse/jmse-10-01176/article_deploy/html/images/jmse-10-01176-g009-550.jpg",
+    "preview_width": 388,
+    "preview_height": 550,
+    "crop_pixels": [
+      26,
+      6,
+      383,
+      337
+    ],
+    "evidence": "Caption identifies normal faults reactivated as reverse during Plio-Pleistocene.",
+    "warning": "Interpretation overlays; history label from author, not inferred from pixels.",
+    "download_status": "not_downloaded",
+    "license": "Article open access; verify figure-specific third-party rights before reuse"
+  },
+  {
+    "class_id": "08_tectonic_inversion",
+    "sample_id": "ligurian_b",
+    "doi": "10.3390/jmse10091176",
+    "figure": "9b",
+    "role": "reference_interpreted",
+    "image_url": "https://mdpi-res.com/jmse/jmse-10-01176/article_deploy/html/images/jmse-10-01176-g009-550.jpg",
+    "preview_width": 388,
+    "preview_height": 550,
+    "crop_pixels": [
+      26,
+      343,
+      383,
+      543
+    ],
+    "evidence": "Caption identifies normal faults reactivated as reverse during Plio-Pleistocene.",
+    "warning": "Interpretation overlays; history label from author, not inferred from pixels.",
+    "download_status": "not_downloaded",
+    "license": "Article open access; verify figure-specific third-party rights before reuse"
+  },
+  {
+    "class_id": "09_polygonal",
+    "sample_id": "wrona2017_map",
+    "doi": "10.3389/feart.2017.00101",
+    "figure": "2b",
+    "role": "reference_attribute",
+    "image_url": "https://www.frontiersin.org/files/Articles/305423/xml-images/feart-05-00101-g0002.webp",
+    "preview_width": 782,
+    "preview_height": 1000,
+    "crop_pixels": [
+      503,
+      22,
+      777,
+      610
+    ],
+    "evidence": "Coherence attribute shows polygonal fault network.",
+    "warning": "Includes map annotations; not raw seismic amplitudes.",
+    "download_status": "not_downloaded",
+    "license": "Article open access; verify figure-specific third-party rights before reuse"
+  },
+  {
+    "class_id": "09_polygonal",
+    "sample_id": "wrona2017_section",
+    "doi": "10.3389/feart.2017.00101",
+    "figure": "2d",
+    "role": "reference_interpreted",
+    "image_url": "https://www.frontiersin.org/files/Articles/305423/xml-images/feart-05-00101-g0002.webp",
+    "preview_width": 782,
+    "preview_height": 1000,
+    "crop_pixels": [
+      60,
+      612,
+      755,
+      995
+    ],
+    "evidence": "Layer-confined listric polygonal faults.",
+    "warning": "Includes annotations; use plan view for network classification.",
+    "download_status": "not_downloaded",
+    "license": "Article open access; verify figure-specific third-party rights before reuse"
+  }
+]

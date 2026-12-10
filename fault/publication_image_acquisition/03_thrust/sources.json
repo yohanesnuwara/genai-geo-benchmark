@@ -1,0 +1,162 @@
+[
+  {
+    "class_id": "03_thrust",
+    "sample_id": "kura_a",
+    "doi": "10.3389/feart.2023.1195767",
+    "figure": "3A",
+    "role": "input_candidate",
+    "image_url": "https://www.frontiersin.org/files/Articles/1195767/xml-images/feart-11-1195767-g003.webp",
+    "preview_width": 1000,
+    "preview_height": 786,
+    "crop_pixels": [
+      49,
+      50,
+      358,
+      154
+    ],
+    "evidence": "Western Kura thrust belt; paired interpretation shows thrusts.",
+    "warning": "Actual visible panel lettering used; caption mixes BB/CC ordering, do not use line name as ID.",
+    "download_status": "not_downloaded",
+    "license": "Article open access; verify figure-specific third-party rights before reuse"
+  },
+  {
+    "class_id": "03_thrust",
+    "sample_id": "kura_b",
+    "doi": "10.3389/feart.2023.1195767",
+    "figure": "3B",
+    "role": "reference_interpreted",
+    "image_url": "https://www.frontiersin.org/files/Articles/1195767/xml-images/feart-11-1195767-g003.webp",
+    "preview_width": 1000,
+    "preview_height": 786,
+    "crop_pixels": [
+      49,
+      232,
+      358,
+      335
+    ],
+    "evidence": "Author interpreted thrusts and associated folding.",
+    "warning": "",
+    "download_status": "not_downloaded",
+    "license": "Article open access; verify figure-specific third-party rights before reuse"
+  },
+  {
+    "class_id": "03_thrust",
+    "sample_id": "kura_c",
+    "doi": "10.3389/feart.2023.1195767",
+    "figure": "3C",
+    "role": "input_candidate",
+    "image_url": "https://www.frontiersin.org/files/Articles/1195767/xml-images/feart-11-1195767-g003.webp",
+    "preview_width": 1000,
+    "preview_height": 786,
+    "crop_pixels": [
+      48,
+      414,
+      411,
+      518
+    ],
+    "evidence": "Western Kura thrust belt; paired interpretation shows thrusts.",
+    "warning": "Actual visible panel lettering used; caption mixes BB/CC ordering, do not use line name as ID.",
+    "download_status": "not_downloaded",
+    "license": "Article open access; verify figure-specific third-party rights before reuse"
+  },
+  {
+    "class_id": "03_thrust",
+    "sample_id": "kura_d",
+    "doi": "10.3389/feart.2023.1195767",
+    "figure": "3D",
+    "role": "reference_interpreted",
+    "image_url": "https://www.frontiersin.org/files/Articles/1195767/xml-images/feart-11-1195767-g003.webp",
+    "preview_width": 1000,
+    "preview_height": 786,
+    "crop_pixels": [
+      48,
+      584,
+      411,
+      688
+    ],
+    "evidence": "Author interpreted thrusts and associated folding.",
+    "warning": "",
+    "download_status": "not_downloaded",
+    "license": "Article open access; verify figure-specific third-party rights before reuse"
+  },
+  {
+    "class_id": "03_thrust",
+    "sample_id": "kura_e",
+    "doi": "10.3389/feart.2023.1195767",
+    "figure": "3E",
+    "role": "input_candidate",
+    "image_url": "https://www.frontiersin.org/files/Articles/1195767/xml-images/feart-11-1195767-g003.webp",
+    "preview_width": 1000,
+    "preview_height": 786,
+    "crop_pixels": [
+      719,
+      49,
+      994,
+      132
+    ],
+    "evidence": "Western Kura thrust belt; paired interpretation shows thrusts.",
+    "warning": "Actual visible panel lettering used; caption mixes BB/CC ordering, do not use line name as ID.",
+    "download_status": "not_downloaded",
+    "license": "Article open access; verify figure-specific third-party rights before reuse"
+  },
+  {
+    "class_id": "03_thrust",
+    "sample_id": "kura_f",
+    "doi": "10.3389/feart.2023.1195767",
+    "figure": "3F",
+    "role": "reference_interpreted",
+    "image_url": "https://www.frontiersin.org/files/Articles/1195767/xml-images/feart-11-1195767-g003.webp",
+    "preview_width": 1000,
+    "preview_height": 786,
+    "crop_pixels": [
+      719,
+      201,
+      994,
+      298
+    ],
+    "evidence": "Author interpreted thrusts and associated folding.",
+    "warning": "",
+    "download_status": "not_downloaded",
+    "license": "Article open access; verify figure-specific third-party rights before reuse"
+  },
+  {
+    "class_id": "03_thrust",
+    "sample_id": "kura_g",
+    "doi": "10.3389/feart.2023.1195767",
+    "figure": "3G",
+    "role": "input_candidate",
+    "image_url": "https://www.frontiersin.org/files/Articles/1195767/xml-images/feart-11-1195767-g003.webp",
+    "preview_width": 1000,
+    "preview_height": 786,
+    "crop_pixels": [
+      602,
+      359,
+      995,
+      522
+    ],
+    "evidence": "Western Kura thrust belt; paired interpretation shows thrusts.",
+    "warning": "Actual visible panel lettering used; caption mixes BB/CC ordering, do not use line name as ID.",
+    "download_status": "not_downloaded",
+    "license": "Article open access; verify figure-specific third-party rights before reuse"
+  },
+  {
+    "class_id": "03_thrust",
+    "sample_id": "kura_h",
+    "doi": "10.3389/feart.2023.1195767",
+    "figure": "3H",
+    "role": "reference_interpreted",
+    "image_url": "https://www.frontiersin.org/files/Articles/1195767/xml-images/feart-11-1195767-g003.webp",
+    "preview_width": 1000,
+    "preview_height": 786,
+    "crop_pixels": [
+      602,
+      589,
+      995,
+      746
+    ],
+    "evidence": "Author interpreted thrusts and associated folding.",
+    "warning": "",
+    "download_status": "not_downloaded",
+    "license": "Article open access; verify figure-specific third-party rights before reuse"
+  }
+]

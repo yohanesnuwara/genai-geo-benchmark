@@ -1,0 +1,42 @@
+[
+  {
+    "class_id": "09_polygonal",
+    "sample_id": "wrona2017_map",
+    "doi": "10.3389/feart.2017.00101",
+    "figure": "2b",
+    "role": "reference_attribute",
+    "image_url": "https://www.frontiersin.org/files/Articles/305423/xml-images/feart-05-00101-g0002.webp",
+    "preview_width": 782,
+    "preview_height": 1000,
+    "crop_pixels": [
+      503,
+      22,
+      777,
+      610
+    ],
+    "evidence": "Coherence attribute shows polygonal fault network.",
+    "warning": "Includes map annotations; not raw seismic amplitudes.",
+    "download_status": "not_downloaded",
+    "license": "Article open access; verify figure-specific third-party rights before reuse"
+  },
+  {
+    "class_id": "09_polygonal",
+    "sample_id": "wrona2017_section",
+    "doi": "10.3389/feart.2017.00101",
+    "figure": "2d",
+    "role": "reference_interpreted",
+    "image_url": "https://www.frontiersin.org/files/Articles/305423/xml-images/feart-05-00101-g0002.webp",
+    "preview_width": 782,
+    "preview_height": 1000,
+    "crop_pixels": [
+      60,
+      612,
+      755,
+      995
+    ],
+    "evidence": "Layer-confined listric polygonal faults.",
+    "warning": "Includes annotations; use plan view for network classification.",
+    "download_status": "not_downloaded",
+    "license": "Article open access; verify figure-specific third-party rights before reuse"
+  }
+]

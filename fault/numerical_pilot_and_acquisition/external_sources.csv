@@ -1,0 +1,11 @@
+source,url,representation,class_evidence,status
+RGM,https://github.com/lanl/rgm,generator,normal/reverse/thrust/listric/flower candidates; validate parameter meaning,not executed
+multiclass generator,https://github.com/roderickperez/faultSeg_synthDataGeneration_EAGE_FirstBreak,generator,normal/reverse,not executed
+flower volumes,https://zenodo.org/records/20130881,NumPy,flower family only; positive/negative not verified,not downloaded
+NZ3D thrust,https://zenodo.org/records/22070539,SEG-Y,"thrust study region, not per-voxel class",not downloaded; noncommercial terms
+F3 polygonal,https://modelscope.cn/datasets/douyimin/CIG-Bench-Dataset,NPZ,"seis_polyfault, survey-level class",not downloaded
+GemPy graben,https://docs.gempy.org/tutorials/b_fundamentals/e05_3d_visualization.html,generator,graben candidate,not executed
+Domeyko,https://doi.org/10.5880/fidgeo.2024.049,research data,inversion/thrust; file format unverified,not downloaded
+SCEC CFM,https://zenodo.org/records/13685611,mesh,slip style metadata; not seismic,not downloaded
+SF3D,https://doi.org/10.13127/sf3d1.0,mesh,class field mapping unverified,not downloaded
+Gullfaks,https://github.com/pytzcarraldo/uninterp,tabular,normal fault system candidate,not downloaded

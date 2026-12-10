@@ -1,0 +1,22 @@
+[
+  {
+    "class_id": "07_horst_graben",
+    "sample_id": "pantano_b",
+    "doi": "10.3390/rs17223717",
+    "figure": "4B",
+    "role": "reference_interpreted",
+    "image_url": "https://mdpi-res.com/remotesensing/remotesensing-17-03717/article_deploy/html/images/remotesensing-17-03717-g004-550.jpg",
+    "preview_width": 550,
+    "preview_height": 204,
+    "crop_pixels": [
+      128,
+      101,
+      490,
+      193
+    ],
+    "evidence": "Fault-bounded structural depression along P2; authors describe horst/graben architecture.",
+    "warning": "Clean profiles in supplements S6/S7; crop contains colored interpretations.",
+    "download_status": "not_downloaded",
+    "license": "Article open access; verify figure-specific third-party rights before reuse"
+  }
+]

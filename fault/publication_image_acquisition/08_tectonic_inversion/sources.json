@@ -1,0 +1,42 @@
+[
+  {
+    "class_id": "08_tectonic_inversion",
+    "sample_id": "ligurian_a",
+    "doi": "10.3390/jmse10091176",
+    "figure": "9a",
+    "role": "reference_interpreted",
+    "image_url": "https://mdpi-res.com/jmse/jmse-10-01176/article_deploy/html/images/jmse-10-01176-g009-550.jpg",
+    "preview_width": 388,
+    "preview_height": 550,
+    "crop_pixels": [
+      26,
+      6,
+      383,
+      337
+    ],
+    "evidence": "Caption identifies normal faults reactivated as reverse during Plio-Pleistocene.",
+    "warning": "Interpretation overlays; history label from author, not inferred from pixels.",
+    "download_status": "not_downloaded",
+    "license": "Article open access; verify figure-specific third-party rights before reuse"
+  },
+  {
+    "class_id": "08_tectonic_inversion",
+    "sample_id": "ligurian_b",
+    "doi": "10.3390/jmse10091176",
+    "figure": "9b",
+    "role": "reference_interpreted",
+    "image_url": "https://mdpi-res.com/jmse/jmse-10-01176/article_deploy/html/images/jmse-10-01176-g009-550.jpg",
+    "preview_width": 388,
+    "preview_height": 550,
+    "crop_pixels": [
+      26,
+      343,
+      383,
+      543
+    ],
+    "evidence": "Caption identifies normal faults reactivated as reverse during Plio-Pleistocene.",
+    "warning": "Interpretation overlays; history label from author, not inferred from pixels.",
+    "download_status": "not_downloaded",
+    "license": "Article open access; verify figure-specific third-party rights before reuse"
+  }
+]

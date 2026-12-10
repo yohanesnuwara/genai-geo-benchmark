@@ -1,0 +1,42 @@
+[
+  {
+    "class_id": "02_reverse",
+    "sample_id": "trompsburg_a",
+    "doi": "10.3389/feart.2022.839995",
+    "figure": "6A",
+    "role": "input_candidate",
+    "image_url": "https://www.frontiersin.org/files/Articles/839995/xml-images/feart-10-839995-g006.webp",
+    "preview_width": 1000,
+    "preview_height": 825,
+    "crop_pixels": [
+      174,
+      35,
+      335,
+      180
+    ],
+    "evidence": "Reverse fault near CMP 2250, reflector R2.",
+    "warning": "Local region crop approximately aligned to reference; retain full figure for context.",
+    "download_status": "not_downloaded",
+    "license": "Article open access; verify figure-specific third-party rights before reuse"
+  },
+  {
+    "class_id": "02_reverse",
+    "sample_id": "trompsburg_c",
+    "doi": "10.3389/feart.2022.839995",
+    "figure": "6C",
+    "role": "reference_interpreted",
+    "image_url": "https://www.frontiersin.org/files/Articles/839995/xml-images/feart-10-839995-g006.webp",
+    "preview_width": 1000,
+    "preview_height": 825,
+    "crop_pixels": [
+      174,
+      476,
+      335,
+      625
+    ],
+    "evidence": "R2 offset interpreted as reverse fault.",
+    "warning": "",
+    "download_status": "not_downloaded",
+    "license": "Article open access; verify figure-specific third-party rights before reuse"
+  }
+]
