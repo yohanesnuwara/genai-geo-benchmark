@@ -1,4 +1,8 @@
 model,picture_correct,2d_correct,3d_correct,total_correct,max,accuracy
+gemini-4-carbon,18,18,18,54,54,1.000
+gemini-4-hydrogen,18,18,18,54,54,1.000
+gemini-4-neon,18,18,18,54,54,1.000
+gemini-helium,18,18,18,54,54,1.000
 gpt-6.2-astra,18,18,18,54,54,1.000
 gpt-6.2-sol,18,18,18,54,54,1.000
 claude-opus-5.5,17,18,18,53,54,0.981
