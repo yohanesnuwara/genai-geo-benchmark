@@ -1,4 +1,16 @@
 model,track,01_normal,02_reverse,03_thrust,04_listric,05_positive_flower,06_negative_flower,07_horst_graben,08_tectonic_inversion,09_polygonal
+gemini-4-carbon,picture,2,2,2,2,2,2,2,2,2
+gemini-4-carbon,2d,2,2,2,2,2,2,2,2,2
+gemini-4-carbon,3d,2,2,2,2,2,2,2,2,2
+gemini-4-hydrogen,picture,2,2,2,2,2,2,2,2,2
+gemini-4-hydrogen,2d,2,2,2,2,2,2,2,2,2
+gemini-4-hydrogen,3d,2,2,2,2,2,2,2,2,2
+gemini-4-neon,picture,2,2,2,2,2,2,2,2,2
+gemini-4-neon,2d,2,2,2,2,2,2,2,2,2
+gemini-4-neon,3d,2,2,2,2,2,2,2,2,2
+gemini-helium,picture,2,2,2,2,2,2,2,2,2
+gemini-helium,2d,2,2,2,2,2,2,2,2,2
+gemini-helium,3d,2,2,2,2,2,2,2,2,2
 gpt-6.2-astra,picture,2,2,2,2,2,2,2,2,2
 gpt-6.2-astra,2d,2,2,2,2,2,2,2,2,2
 gpt-6.2-astra,3d,2,2,2,2,2,2,2,2,2
